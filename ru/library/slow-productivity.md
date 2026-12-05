@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-037
 short: Slow Productivity
 aliases:

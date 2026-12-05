@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-051
 short: "No Bullshit Guide"
 aliases:

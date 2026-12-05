@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-043
 short: On Revolution
 aliases:

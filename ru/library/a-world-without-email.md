@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-038
 short: World Without Email
 aliases:

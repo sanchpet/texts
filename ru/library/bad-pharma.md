@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-046
 short: Bad Pharma
 aliases:

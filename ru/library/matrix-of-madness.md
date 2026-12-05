@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-041
 short: Матрица безумия
 aliases:

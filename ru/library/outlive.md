@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-048
 short: Outlive
 aliases:

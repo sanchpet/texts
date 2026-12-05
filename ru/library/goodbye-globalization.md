@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-045
 short: Goodbye Globalization
 aliases:

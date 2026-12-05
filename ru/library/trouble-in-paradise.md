@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-042
 short: Trouble in Paradise
 aliases:

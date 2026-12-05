@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-039
 short: Protocols
 aliases:

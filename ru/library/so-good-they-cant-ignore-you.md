@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-036
 short: So Good
 aliases:

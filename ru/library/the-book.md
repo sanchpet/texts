@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-053
 short: "The Book"
 aliases:

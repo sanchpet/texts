@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-052
 short: "What If?"
 aliases:

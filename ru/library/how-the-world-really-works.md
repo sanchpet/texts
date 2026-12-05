@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-034
 short: Как устроен мир на самом деле
 aliases:

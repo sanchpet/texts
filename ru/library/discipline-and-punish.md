@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-040
 short: Надзирать и наказывать
 aliases:

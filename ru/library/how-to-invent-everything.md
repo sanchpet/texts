@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-050
 short: "Как изобрести всё"
 aliases:

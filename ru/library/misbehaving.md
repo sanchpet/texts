@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-031
 short: Новая поведенческая экономика
 aliases:

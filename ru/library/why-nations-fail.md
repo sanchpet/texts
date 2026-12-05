@@ -1,5 +1,7 @@
 ---
 type: book
+timed: true
+invested: true
 id: R-044
 short: Why Nations Fail
 aliases:
