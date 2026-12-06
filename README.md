@@ -4,8 +4,7 @@ Texts of [sanch.pet](https://sanch.pet): Markdown and media only. The site engin
 
 The garage door is open: texts are visible here from their first edit, before they are published, with the whole history. Links that point outside the published corpus are visible here too; the build strips them from the site.
 
-- `posts/`, `notes/` — dated texts and short notes
-- `evergreen/` — evergreen notes, revised over time
+- `writings/` — what I write: `posts/` (dated texts), `notes/` (short notes), `evergreen/` (notes revised over time); the site has them at `/posts/`, `/notes/` and `/evergreen/`
 - `sources/` — a card per book and per course with the page that shelves them; the site files them into `library/` and `courses/`
 - `engineering/radar/` — the tech radar: its page and a card per tool
 - `index.md` — the home page
