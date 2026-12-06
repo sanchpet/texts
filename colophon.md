@@ -40,7 +40,7 @@ The tech radar is inspired by the [Technology Radar](https://www.thoughtworks.co
 
 I started taking notes a very long time ago. I want to thank [Tseren Tserenov](https://github.com/TserenTserenov) and [Anatoly Levenchuk](https://github.com/ailev) from [MIM](https://system-school.ru/) for helping me put new meaning into the method of thinking by writing.
 
-Thanks to [Aaron](https://github.com/aarnphm) and [Andy](https://notes.andymatuschak.org/About_these_notes) for their great sites, which I draw inspiration from for this place. By the way, I [borrowed](https://aarnphm.xyz/colophon) the idea of a colophon from Aaron too.
+Thanks to [Aaron](https://github.com/aarnphm) and [Andy](https://notes.andymatuschak.org/About_these_notes) whose sites inspired this one. By the way, I [borrowed](https://aarnphm.xyz/colophon) the idea of a colophon from Aaron too.
 
 [^1]: I picked this licence hoping that someone will someday care about my publications at all. In this form it puts practically no obstacles in the way.
 
