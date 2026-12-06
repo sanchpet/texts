@@ -26,7 +26,9 @@ timeEntries:
   - startTime: 2026-12-06T07:12:33.663Z
     description: Work session
     endTime: 2026-12-06T11:39:23.922+04:00
-dateModified: 2026-12-06T11:39:24.830+04:00
+  - startTime: 2026-12-06T15:05:00.643Z
+    description: Work session
+dateModified: 2026-12-06T19:05:00.642+04:00
 ---
 
 ```dataviewjs
