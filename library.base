@@ -1,7 +1,7 @@
 filters:
   and:
     - type == "book"
-    - file.inFolder("50-garden/ru/library")
+    - file.inFolder("50-garden/sources/library")
 formulas:
   score: if(status == "done", 0, if(demand, 4, 0) + if(want, want, 2) * 2 + if(chunks, 1, 0))
 properties:
