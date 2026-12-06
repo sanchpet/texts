@@ -9,7 +9,7 @@ aliases:
 author: "Hannah Arendt"
 year: 1963
 category: "philosophy"
-status: later
+status: in-progress
 plan: "leisure"
 queue:
 want: 2
@@ -19,6 +19,7 @@ cover: "[[arendt-on-revolution.jpg]]"
 description: "The American and French revolutions compared — why one founded freedom and the other drowned in the social question."
 created: 2026-11-17
 translation: machine
+dateModified: 2026-12-05T19:41:39.233+04:00
 ---
 
 ```dataviewjs
