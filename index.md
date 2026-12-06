@@ -2,6 +2,7 @@
 title: sanchpet
 cssclasses:
   - home
+description: An engineer, a writer, a bit of an athlete, and above all someone learning to think.
 ---
 
 I'm Aleksandr. Online I'm better known as *sanchpet*. If you want to write to me, [email](mailto:petrov@sanch.pet) works best.
@@ -12,4 +13,4 @@ I also practise *slow reading*, and as part of that practice I love collecting [
 
 ---
 
-[[50-garden/stream|stream]] [[50-garden/colophon|colophon]]
+[[50-garden/stream|stream]] [[50-garden/colophon|colophon]] [github](https://github.com/sanchpet/sanch.pet)
