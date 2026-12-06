@@ -10,7 +10,7 @@ description: An engineer, a writer, a bit of an athlete, and above all someone l
 > [!reveal]
 > Perhaps what I am is not as ==important==
 > as what I can ==offer== you
-> in exchange for coming all this way.
+> in exchange for coming all this way...
 
 To understand a person better, watch what they give their attention to. In the broadest sense, I am learning to [[thinking|think]]. Professionally, I'm into [[50-garden/study-plan|studying distributed systems]] and engineering in *kubernetes*.
 
