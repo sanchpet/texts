@@ -5,7 +5,7 @@ cssclasses:
 description: An engineer, a writer, a bit of an athlete, and above all someone learning to think.
 ---
 
-I'm Aleksandr. Online I'm better known as *sanchpet*. If you want to write to me, [email](mailto:petrov@sanch.pet) works best.
+I am Aleksandr. Online I'm better known as *sanchpet*. If you want to write to me, [email](mailto:petrov@sanch.pet) works best.
 
 To understand a person better, watch what they give their attention to. In the broadest sense, I am learning to [[thinking|think]]. Professionally, I'm into [[50-garden/study-plan|studying distributed systems]] and engineering in *kubernetes*.
 
