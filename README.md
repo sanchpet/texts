@@ -4,10 +4,13 @@ Texts of [sanch.pet](https://sanch.pet): Markdown and media only. The site engin
 
 The garage door is open: texts are visible here from their first edit, before they are published, with the whole history. Links that point outside the published corpus are visible here too; the build strips them from the site.
 
-- `posts/` — dated texts
+- `posts/`, `notes/` — dated texts and short notes
 - `evergreen/` — evergreen notes, revised over time
-- `library/` — the book catalogue: a card per book, and the page that shelves them
+- `sources/` — a card per book and per course; the site files them into `library/` and `courses/`
+- `library/`, `courses/`, `engineering/radar/` — the pages that shelve them
 - `index.md` — the home page
+
+A text is written once, in one language. English is the default; a Russian text says `lang: ru`.
 
 ## License
 

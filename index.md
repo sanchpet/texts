@@ -1,7 +1,16 @@
 ---
-title: Учусь мыслить · Learning to think
-description: Личная вики и журнал · A personal wiki and journal
+title: Learning to think
+description: A personal wiki and journal — learning to think and to understand.
+cssclasses:
+  - home
 ---
 
-- [Русский](ru/)
-- [English](en/)
+I'm Aleksandr. Online I'm better known as *sanchpet*. If you want to write to me, [email](mailto:petrov@sanch.pet) works best.
+
+To understand a person better, watch what they give their attention to. In the broadest sense, I am learning to [[thinking|think]]. Professionally, I'm into [[50-garden/study-plan|studying distributed systems]] and engineering in *kubernetes*.
+
+I also practise *slow reading*, and as part of that practice I love collecting [[50-garden/library/index|books]].
+
+---
+
+[[50-garden/stream|stream]] [[50-garden/colophon|colophon]]
