@@ -201,7 +201,7 @@ w8HgPJ8Z: [[no-bullshit-guide-to-math-and-physics]]
 
 iUIya7nY: [[deep-work]]
 
-xRMn94Go: [[50-garden/library/index|Библиотека]]
+xRMn94Go: [[50-garden/sources/library/index|Библиотека]]
 
 YibQsU7U: [[discipline-and-punish]]
 
@@ -4705,7 +4705,7 @@ YibQsU7U: [[discipline-and-punish]]
    "isDeleted": false,
    "boundElements": [],
    "updated": 1794934505604,
-   "link": "[[50-garden/library/index|Библиотека]]",
+   "link": "[[50-garden/sources/library/index|Библиотека]]",
    "locked": false,
    "index": "b0x"
   },

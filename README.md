@@ -6,8 +6,8 @@ The garage door is open: texts are visible here from their first edit, before th
 
 - `posts/`, `notes/` — dated texts and short notes
 - `evergreen/` — evergreen notes, revised over time
-- `sources/` — a card per book and per course; the site files them into `library/` and `courses/`
-- `library/`, `courses/`, `engineering/radar/` — the pages that shelve them
+- `sources/` — a card per book and per course with the page that shelves them; the site files them into `library/` and `courses/`
+- `engineering/radar/` — the tech radar: its page and a card per tool
 - `index.md` — the home page
 
 A text is written once, in one language. English is the default; a Russian text says `lang: ru`.

@@ -9,7 +9,7 @@ I'm Aleksandr. Online I'm better known as *sanchpet*. If you want to write to me
 
 To understand a person better, watch what they give their attention to. In the broadest sense, I am learning to [[thinking|think]]. Professionally, I'm into [[50-garden/study-plan|studying distributed systems]] and engineering in *kubernetes*.
 
-I also practise *slow reading*, and as part of that practice I love collecting [[50-garden/library/index|books]].
+I also practise *slow reading*, and as part of that practice I love collecting [[50-garden/sources/library/index|books]].
 
 ---
 
