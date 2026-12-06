@@ -9,7 +9,7 @@ created: 2026-11-18
 filters:
   and:
     - type == "course"
-    - file.inFolder("ru/courses")
+    - file.inFolder("en/courses")
 properties:
   file.name:
     displayName: Курс

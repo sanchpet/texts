@@ -9,7 +9,7 @@ created: 2026-11-13
 filters:
   and:
     - type == "book"
-    - file.inFolder("ru/library")
+    - file.inFolder("en/library")
 properties:
   author:
     displayName: Автор
