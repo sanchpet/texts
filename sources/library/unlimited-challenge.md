@@ -57,7 +57,7 @@ GROUP BY link(file.link, regexreplace(file.aliases[0], " \([^()]*\)$", "")) AS "
 SORT rows.file.ctime ASC
 ```
 
-## Texts from this source
+## Writings from this source
 
 ```dataviewjs
 await dv.view("20-library/pipeline/views/text-sources", { mode: "texts" });

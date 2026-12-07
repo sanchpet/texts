@@ -3,6 +3,8 @@ type: evergreen
 aliases:
   - Time as an engineering system
 domain: engineering
+sources:
+  - "[[kleppmann-distributed-systems|Distributed Systems]]"
 cover: "[[vremya-kak-inzhenernaya-sistema-20261130162012.png]]"
 published: 2026-11-30
 revised: 2026-11-30
