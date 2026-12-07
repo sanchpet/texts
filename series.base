@@ -18,19 +18,19 @@ views:
       and:
         - draft != true
     groupBy:
-      property: note.series
+      property: series
       direction: ASC
     order:
       - file.name
       - aliases
       - published
     sort:
-      - property: note.published
+      - property: published
         direction: ASC
   - type: table
     name: Все, с черновиками
     groupBy:
-      property: note.series
+      property: series
       direction: ASC
     order:
       - file.name
@@ -38,5 +38,5 @@ views:
       - published
       - draft
     sort:
-      - property: note.published
+      - property: published
         direction: ASC
