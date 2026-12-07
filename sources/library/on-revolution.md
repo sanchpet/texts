@@ -26,12 +26,12 @@ dateModified: 2026-12-05T19:41:39.233+04:00
 await dv.view("20-library/pipeline/views/card-status");
 ```
 
-## Краткие итоги чтения
+## Brief takeaways
 
-## Учебные заметки
+## Learning notes
 
 ```meta-bind-button
-label: Создать заметку
+label: New note
 style: default
 actions:
   - type: templaterCreateNote
@@ -41,14 +41,14 @@ actions:
 ```
 
 ```dataview
-TABLE rows.file.cday AS "Дата"
+TABLE rows.file.cday AS "Date"
 FROM [[]]
 WHERE type = "learn-note"
-GROUP BY link(file.link, regexreplace(file.aliases[0], " \([^()]*\)$", "")) AS "Заметка"
+GROUP BY link(file.link, regexreplace(file.aliases[0], " \([^()]*\)$", "")) AS "Note"
 SORT rows.file.ctime ASC
 ```
 
-## Тексты по источнику
+## Texts from this source
 
 ```dataviewjs
 await dv.view("20-library/pipeline/views/text-sources", { mode: "texts" });

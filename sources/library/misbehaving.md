@@ -38,7 +38,7 @@ Life is felt as change. As the relative change in life gets smaller, the same ga
 %%
 Русский оригинал итогов, с которого сделан перевод выше:
 
-## Краткие итоги чтения
+## Brief takeaways
 Несколько коротких и интересных мыслей, которые зацепили меня, я оставлю прямо здесь.
 
 *Знание задним числом* - распространённое когнитивное искажение в менеджменте и финансах - это склонность воспринимать события, которые уже произошли, за очевидные и предсказуемые. Такое восприятие искажает процессы памяти за счёт некорректного воспроизведения прошлого опыта, приводя к ложным теоретическим заключениям. В финансовом анализе эта ошибка может привести к чрезмерной уверенности в том, насколько точно эксперт может предсказать будущее колебание цен на акцию.
@@ -48,10 +48,10 @@ Life is felt as change. As the relative change in life gets smaller, the same ga
 Жизнь ощущается, как изменения. По мере снижения относительной перемены в жизни одни и те же приобретения и потери ощущаются не так ярко. Найти 10 баксов на улице, будучи школьником без карманных денег, принесёт гораздо больше счастья, чем если эти деньги ты находишь, будучи инженером с зарплатой в 5000. И при этом потеря 10 долларов ощущается примерно в два раза болезненнее, чем их приобретение.
 %%
 
-## Учебные заметки
+## Learning notes
 
 ```meta-bind-button
-label: Создать заметку
+label: New note
 style: default
 actions:
   - type: templaterCreateNote
@@ -61,14 +61,14 @@ actions:
 ```
 
 ```dataview
-TABLE rows.file.cday AS "Дата"
+TABLE rows.file.cday AS "Date"
 FROM [[]] OR [[R-031-misbehaving]]
 WHERE type = "learn-note"
-GROUP BY link(file.link, regexreplace(file.aliases[0], " \([^()]*\)$", "")) AS "Заметка"
+GROUP BY link(file.link, regexreplace(file.aliases[0], " \([^()]*\)$", "")) AS "Note"
 SORT rows.file.ctime ASC
 ```
 
-## Тексты по источнику
+## Texts from this source
 
 ```dataviewjs
 await dv.view("20-library/pipeline/views/text-sources", { mode: "texts" });
