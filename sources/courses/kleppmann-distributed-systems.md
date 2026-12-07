@@ -60,13 +60,21 @@ await dv.view("20-library/pipeline/views/card-status");
 await dv.view("20-library/pipeline/views/course-sections");
 ```
 
-## О курсе
+## About the course
 
+Martin Kleppmann, *Distributed Systems*: lectures 9–16 of Concurrent and Distributed Systems, Cambridge Computer Science Tripos Part IB, the 2025/26 edition. The notes run to 93 pages: a slide with the text beneath it.
+
+[Notes, PDF](https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/dist-sys-notes.pdf) · [slides](https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/dist-sys-slides.pdf) · [course materials](https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/materials.html) · [demo code](https://github.com/ept/ConcDistSys-demos)
+
+Free and theoretical; it assumes engineering experience and operating systems, and needs almost no mathematics. The 2025/26 lecture recordings sit in the university's Moodle; only the [2021/22 playlist](https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB) is public, and the chapters have been rearranged since, so match a video to the text by section title, not by number.
+
+%%
 Martin Kleppmann, *Distributed Systems* — лекции 9–16 курса Concurrent and Distributed Systems, Cambridge Computer Science Tripos Part IB, редакция 2025/26. Заметки на 93 страницы: слайд и текст под ним.
 
 [Заметки, PDF](https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/dist-sys-notes.pdf) · [слайды](https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/dist-sys-slides.pdf) · [материалы курса](https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/materials.html) · [демо-код](https://github.com/ept/ConcDistSys-demos)
 
 Бесплатный, теоретический; вход — инженерный опыт и операционные системы, математики почти нет. Записи лекций 2025/26 лежат в Moodle университета; публичен только [плейлист 2021/22](https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB), а с тех пор главы перекроены — сверять видео с текстом по названию раздела, не по номеру.
+%%
 
 ## Texts from this source
 
@@ -74,6 +82,26 @@ Martin Kleppmann, *Distributed Systems* — лекции 9–16 курса Concu
 await dv.view("20-library/pipeline/views/text-sources", { mode: "texts" });
 ```
 
+## Syllabus
+
+| Ch. | Topic | Pp. | Question before reading |
+|---|---|---|---|
+| 1 | Introduction: why distribute, the network, availability and fault tolerance, RPC | 2–14 | — |
+| 2 | Models of distributed systems: the two generals, the Byzantine generals, node and network models, failure detectors | 15–26 | can two parties be sure to agree over an unreliable channel? |
+| 3 | Time, clocks: physical clocks, synchronisation and monotonic clocks, happens-before | 27–37 | what does "earlier" mean when there is no shared clock? |
+| 3–4 | Logical time and broadcast: Lamport and vector clocks, delivery orders, broadcast algorithms | 38–49 | how do all nodes get to see events in the same order? |
+| 5 | Replication: remote state, quorums, replication through broadcast | 50–59 | — |
+| 6 | Replica consistency: 2PC, linearizability | 60–68 | — |
+| 7 | Consensus and total order broadcast: the problem statement, Raft | 69–79 | — |
+| 8 | Eventual consistency: CRDTs, collaborative editing, summary | 80–93 | — |
+
+## Companions
+
+- Fischer, Lynch, Paterson, *Impossibility of Distributed Consensus with One Faulty Process*, JACM 32(2), 1985 — [PDF](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf). The chapter on consensus only states the result; the proof is here.
+- Lamport, *Time, Clocks, and the Ordering of Events in a Distributed System*, CACM, 1978 — [PDF from the author](https://lamport.azurewebsites.net/pubs/time-clocks.pdf). The primary source for the chapters on time and ordering.
+- MIT 6.5840: the course's papers (Raft, ZooKeeper, Spanner) as the next step.
+
+%%
 ## Программа
 
 | Гл. | Тема | С. | Вопрос до чтения |
@@ -92,6 +120,7 @@ await dv.view("20-library/pipeline/views/text-sources", { mode: "texts" });
 - Fischer, Lynch, Paterson, *Impossibility of Distributed Consensus with One Faulty Process*, JACM 32(2), 1985 — [PDF](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf). В главе о консенсусе результат только сформулирован; доказательство — здесь.
 - Lamport, *Time, Clocks, and the Ordering of Events in a Distributed System*, CACM, 1978 — [PDF у автора](https://lamport.azurewebsites.net/pubs/time-clocks.pdf). Первоисточник к главам о времени и порядке.
 - MIT 6.5840 — статьи курса (Raft, ZooKeeper, Spanner) как следующий шаг.
+%%
 
 ## Learning notes
 
