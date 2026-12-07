@@ -6,11 +6,11 @@ invested: true
 id: R-033
 short: Distributed Systems
 aliases:
-  - "Distributed Systems"
-author: "Martin Kleppmann"
+  - Distributed Systems
+author: Martin Kleppmann
 provider: Cambridge
 year: 2025
-category: "distributed systems"
+category: distributed systems
 status: in-progress
 url: https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/materials.html
 sections:
@@ -22,7 +22,7 @@ sections:
   - Replica consistency
   - Consensus and total order broadcast
   - Eventual consistency
-description: "Martin Kleppmann's lectures on distributed systems — from the two generals and logical time to consensus and CRDTs."
+description: Martin Kleppmann's lectures on distributed systems — from the two generals and logical time to consensus and CRDTs.
 created: 2026-11-18
 timeEntries:
   - startTime: 2026-11-24T06:43:07.442Z
@@ -46,7 +46,9 @@ timeEntries:
   - startTime: 2026-11-27T05:20:01.940Z
     description: Work session
     endTime: 2026-11-27T10:05:01.887+04:00
-dateModified: 2026-11-27T10:05:02.116+04:00
+  - startTime: 2026-12-07T07:17:02.616Z
+    description: Work session
+dateModified: 2026-12-07T11:17:02.616+04:00
 tags:
   - фокус
 translation: machine

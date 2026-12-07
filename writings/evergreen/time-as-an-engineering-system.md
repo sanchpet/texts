@@ -9,7 +9,7 @@ cover: "[[vremya-kak-inzhenernaya-sistema-20261130162012.png]]"
 published: 2026-11-30
 revised: 2026-11-30
 revision: 1
-translation: machine
+translation:
 formerly:
   - en/evergreen/vremya-kak-inzhenernaya-sistema
 original: "[[vremya-kak-inzhenernaya-sistema]]"
