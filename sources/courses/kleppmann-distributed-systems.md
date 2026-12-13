@@ -58,7 +58,9 @@ timeEntries:
   - startTime: 2026-12-13T05:43:05.954Z
     description: Work session
     endTime: 2026-12-13T08:28:05.927+02:00
-dateModified: 2026-12-13T08:28:05.956+02:00
+  - startTime: 2026-12-13T06:41:33.990Z
+    description: Work session
+dateModified: 2026-12-13T08:41:33.990+02:00
 tags:
   - фокус
 translation: machine
