@@ -11,12 +11,12 @@ drafts: []
 sources:
   - "[[kleppmann-distributed-systems|Distributed Systems]]"
 created: 2026-12-18
-draft: true
 tags:
   - distributed-systems
+published: 2026-12-18
+revised: 2026-12-18
+revision: 1
 ---
-
-# Broadcast
 
 ```meta-bind-button
 label: Publish
