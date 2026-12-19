@@ -27,25 +27,27 @@ actions:
     command: obsidian-shellcommands:shell-command-gardennote01
 ```
 
-*Broadcast*[^1] is a form of **group communication**, where one group member sends a message and all other non-faulty group nodes deliver it.
+*Broadcast*[^1] is a form of **group communication**, where one group member sends a message and all nodes in the group deliver it[^3]. Accordingly, a *broadcast protocol* is an algorithm that achieves this. Broadcast protocols are built upon *point-to-point* messaging[^2]. These algorithms are building blocks for higher-level distributed algorithms. 
 
-Therefore, *broadcast protocol* is an algorithm for delivering one message to multiple recipients. Broadcast protocols are built upon *point-to-point* messaging[^2]. These algorithms are building blocks for higher-level distributed algorithms. 
+## Receiving vs delivering
+Generally, broadcast can be described as this sequence. When an application wants to send a message to all nodes in the group:
+1. It uses an algorithm to *broadcast* it.
+2. The sender's copy of the algorithm *sends* a message to other nodes via point-to-point links.
+3. Another node *receives* such a message when it arrives over the link.
+4. The receiver's copy of the algorithm then may *deliver* a message to the application.
 
-When an application wants to send a message to all other nodes in group:
-- It uses an algorithm to broadcast it.
-- The algorithm *sends* message to other nodes.
-- Another nodes *receive* these messages.
-- The algorithm then may *deliver* a message to the application.
+The main thing to notice here is that a message **can be received by another node, but not yet delivered**. A node can have a buffer of messages that it received, but did not hand to the application to guarantee delivery order. This is described in more detail in notes dedicated to algorithms.
 
-The main thing to notice here is that a message **can be received by other node, but not yet delivered**. A node can have a buffer of messages that it received, but did not hand to the application to guarantee delivery order. This is described in more detail in notes dedicated to algorithms.
+## Reliability
+The broadcast protocol *reliability* is defined by guarantees it can give on message delivery – it can be **best-effort** (may drop messages) or **reliable** (non-faulty nodes deliver every message). The timing model is asynchronous/partially synchronous, which gives **no upper bound** on message latency. A reliable broadcast protocol can only promise that a message is delivered **eventually**, never by a deadline.
 
-The broadcast protocol *reliablity* is defined by guarantees it can give on messages delivery and its order. They are built upon system models:
-- Can be **best-effort** (may drop messages) or **reliable** (non-faulty nodes deliver every message).
-- Timing model is asynchronous/partially synchronous $\Rightarrow$ **no upper bound** on message latency
+Besides delivery guarantees, *delivery order* also matters and becomes a second layer of building broadcast protocols.
 ```dataviewjs
 await dv.view("20-library/pipeline/views/text-sources");
 ```
 
-[^1]: Sometimes can be reffered as *multicast*.
+[^1]: Sometimes can be referred to as *multicast*.
 
-[^2]: LAN can provide broadcast at the hardware level (IP multicast), but communication over the Internet typically allows unicast.
+[^2]: A LAN can provide broadcast at the hardware level (IP multicast), but communication over the Internet typically only allows unicast.
+
+[^3]: Even the sender. Whenever a node broadcasts a message, it also delivers that message to itself. This may sound strange, but is important for algorithms that will put specific constraints on delivery order.
