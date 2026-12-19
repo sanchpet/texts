@@ -6,9 +6,8 @@ ring: assess
 area: tools
 since: 2026-11-13
 repo: https://github.com/kubernetes-sigs/descheduler
-description: Выселяет уже запущенные поды, чтобы планировщик разместил их заново.
+description: Evicts pods that are already running, so that the scheduler places them again.
 created: 2026-11-13
-lang: ru
 ---
 
 ```dataviewjs

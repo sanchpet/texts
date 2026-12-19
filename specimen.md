@@ -28,13 +28,13 @@ Second- and third-level headings go into the table of contents on the right. A p
 ## Links
 
 ~~~markdown
-To a note: [[raspredelennye-sistemy|distributed systems]].
-To a section of a note: [[modelirovanie-raspredelennyh-sistem#Поведение сети|network behaviour]].
+To a note: [[distributed-systems|distributed systems]].
+To a section of a note: [[modelling-distributed-systems#Network behaviour|network behaviour]].
 Outwards: [Lamport's paper](https://lamport.azurewebsites.net/pubs/time-clocks.pdf).
 ~~~
 
-To a note: [[raspredelennye-sistemy|distributed systems]].
-To a section of a note: [[modelirovanie-raspredelennyh-sistem#Поведение сети|network behaviour]].
+To a note: [[distributed-systems|distributed systems]].
+To a section of a note: [[modelling-distributed-systems#Network behaviour|network behaviour]].
 Outwards: [Lamport's paper](https://lamport.azurewebsites.net/pubs/time-clocks.pdf).
 
 A link to a note that is not on the site (a draft, a private file) becomes plain text on the page.

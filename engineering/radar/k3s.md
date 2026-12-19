@@ -6,9 +6,8 @@ ring: adopt
 area: platforms
 since: 2026-07-01
 repo: https://github.com/k3s-io/k3s
-description: Дистрибутив Kubernetes одним бинарником — сервер, агент и встроенные аддоны.
+description: 'A Kubernetes distribution in a single binary: server, agent and built-in add-ons.'
 created: 2026-11-14
-lang: ru
 ---
 
 ```dataviewjs
