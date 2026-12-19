@@ -1,12 +1,11 @@
 ---
-title: Учебный план
+title: Study plan
 aliases:
-  - Учебный план
+  - Study plan
 created: 2026-11-16
-description: Что я осваиваю, зачем и из какого времени — карта на 2027 год
-lang: ru
+description: "What I study, why, and where the time comes from: a map for 2027"
 ---
 
-Редакция 0.2. Ступень, у которой есть карточка курса или книги, ведёт на неё по нажатию.
+Revision 0.3. A step that has a course or book card links to it.
 
-![[study-plan.svg|Учебный план 2027: ветви, ступени и окна]]
+![[study-plan.svg|Study plan 2027: branches, steps and windows]]

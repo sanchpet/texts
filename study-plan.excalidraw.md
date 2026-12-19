@@ -1,196 +1,251 @@
 ---
 excalidraw-plugin: parsed
 tags: [excalidraw]
-aliases: ["Учебный план — диаграмма"]
+aliases: ["Study plan — diagram"]
 garden-svg: media/study-plan.svg
-lang: ru
 ---
 ==⚠  Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document. ⚠==
 
 # Excalidraw Data
 
 ## Text Elements
-Учебный план 2027 ^V6ECc8N9
+Study plan 2027 ^V6ECc8N9
 
-ступень — курс с зачётом · ветвь — зачем учусь · окно — из какого времени ^3AW6hUxi
+step — a course with a pass criterion · branch — why I study · window — where the time comes from ^3AW6hUxi
 
-редакция 0.2 ^lvC93huz
+revision 0.3 ^lvC93huz
 
-Наука — распределённые системы в космосе ^nTSOGWxj
+Science — distributed systems in space ^nTSOGWxj
 
-Роль — Kubernetes, Linux и контейнеры до ниточки ^tZNs3LRx
+Role — Kubernetes, Linux and containers, to the last detail ^tZNs3LRx
 
-Трансдисциплины — мыслительное мастерство ^xSa7uf1z
+Transdisciplines — mastery of thinking ^xSa7uf1z
 
-Longevity — как устроено тело, спорт, долгая функциональная жизнь ^xDZB2b1y
+Longevity — how the body works, sport, a long functional life ^xDZB2b1y
 
-Клеппман:
-распределённые
-системы ^5OnvNJB1
+Kleppmann:
+Distributed
+Systems ^5OnvNJB1
 
-курс Cambridge · гл. 1
-прочитана, пишу
-заготовку ^fI779Na9
+Cambridge course · 5 of 8
+chapters read · one note
+per chapter ^fI779Na9
 
-утро ^d38EUfpo
+morning ^d38EUfpo
 
-Вход в орбитальную
-область ^XM9dRLMP
+Entering the
+orbital domain ^XM9dRLMP
 
-три статьи о сетях и
-вычислениях на орбите ^CxKtgpJa
+three papers on networks
+and computing in orbit ^CxKtgpJa
 
-утро ^qbOaHciU
+morning ^qbOaHciU
 
-Воспроизведение
-результата ^WjyhHQQU
+Reproducing
+a result ^WjyhHQQU
 
-объект выбираю пробой
-сборки ^cjkjZWPy
+the object is chosen
+by a trial build ^cjkjZWPy
 
-утро ^2KA953QQ
+morning ^2KA953QQ
 
-рубеж · первая половина 2027 ^swZEjDGV
+milestone · first half of 2027 ^swZEjDGV
 
-Raft: статья и
-лабораторная ^LBFlPXm9
+Raft: paper
+and lab ^LBFlPXm9
 
-MIT 6.5840 · второе
-полугодие ^OYnq6lg2
+MIT 6.5840 · second
+half of the year ^OYnq6lg2
 
-утро ^dVnY2fMn
+morning ^dVnY2fMn
 
-Развилка: теория или
-ремесло ^S4A3nyAb
+Fork: theory
+or craft ^S4A3nyAb
 
-Cachin и др. либо DDIA ^xQ6YFr6D
+Cachin et al. or DDIA ^xQ6YFr6D
 
-утро ^mRZNRNIo
+morning ^mRZNRNIo
 
-Доказательства ^yLEZAYfB
+Proofs ^yLEZAYfB
 
-Lamport 1978, затем FLP ^2UaBlhF5
+Lamport 1978, then FLP ^2UaBlhF5
 
-утро ^lZed7YjO
+morning ^lZed7YjO
 
-Орбитальная
-механика ^j2ulCKqX
+Orbital
+mechanics ^j2ulCKqX
 
-TLE, SGP4, видимость ^zxZ7RwDe
+TLE, SGP4, visibility ^zxZ7RwDe
 
-утро ^GLjCkaWM
+morning ^GLjCkaWM
 
-Статистика
-эксперимента ^Z7Z32Ff2
+Statistics for
+experiments ^Z7Z32Ff2
 
-когда пойдут графики ^mhAPbVia
+when the plots begin ^mhAPbVia
 
-утро ^9S427YWN
+morning ^9S427YWN
 
 TLA+ ^0j6qKT8F
 
-вместе с Raft ^FlIvdfxn
+together with Raft ^FlIvdfxn
 
-утро ^2Gbc45GR
+morning ^2Gbc45GR
 
 iximiuz labs ^0jyZuXwW
 
-сети контейнеров, затем
-eBPF ^XfovN0bX
+container networking,
+then eBPF ^XfovN0bX
 
-роль ^zjAW0np1
+role ^zjAW0np1
 
 containerd ^MKxOLk2U
 
-маршрут · 0 из 11
-уровней ^cozfWmju
+route · 0 of 11
+levels ^cozfWmju
 
-роль ^t6lJl5Gb
+role ^t6lJl5Gb
 
-Системное мышление ^F2ACT7BD
+Systems thinking ^F2ACT7BD
 
-программа МИМ · своё расписание, с
-января 2027 ^3bjUHhlI
+MIM programme · own timetable,
+from January 2027 ^3bjUHhlI
 
-утро ^6lUYmOzu
+morning ^6lUYmOzu
 
-Как устроено тело ^XDutDevg
+How the body works ^XDutDevg
 
-Outlive, затем Lifespan ^3sPs2b2w
+Outlive, then Lifespan ^3sPs2b2w
 
-чтение ^HnW6Ca5E
+reading ^HnW6Ca5E
 
-Сети: маршрутизация, перегрузка,
-очереди ^chzpYXbx
+Networks: routing, congestion,
+queues ^chzpYXbx
 
-путь на iximiuz · нужны и науке, и роли ^HqFU6H2b
+iximiuz path · needed by science and role ^HqFU6H2b
 
-роль ^7B61WBGT
+role ^7B61WBGT
 
-окна: утро · роль · чтение · выходной · ? — не названо;  красная рамка — текущая ступень · пунктир — не решено ^yan2TjeJ
+windows: morning · role · reading · weekend · ? — not named;  red border — current step · dashed — not decided ^yan2TjeJ
 
-Исследование под
-задачу ^seNOuyKC
+Research for
+the task at hand ^seNOuyKC
 
-тему задаёт текущая
-задача: читаю, затем
-пишу ^cltXTSBX
+the current task sets
+the topic: reading,
+then writing ^cltXTSBX
 
-роль ^o7lXetmp
+role ^o7lXetmp
 
-задачи нет —
-запасная очередь ^leBBvWRI
+no task —
+fallback queue ^leBBvWRI
 
-Математика ^JhCc4gIp
+Mathematics ^JhCc4gIp
 
-Савов · в очереди за
-воспроизведением ^lvBPXipk
+Savov · queued after
+the reproduction ^lvBPXipk
 
 ? ^ALPnWH97
 
-Физика ^2NccoyrX
+Physics ^2NccoyrX
 
-в очереди · после
-математики ^fYBLaPyj
+queued · after
+mathematics ^fYBLaPyj
 
 ? ^r5CEPyJb
 
-основания: нужны аспирантуре, тренируют мышление, объясняют мир ^kV42j4YH
+foundations: needed for graduate school, train thinking, explain the world ^kV42j4YH
 
-Биохимия ^VL8skHQD
+Biochemistry ^VL8skHQD
 
-впоследствии ^qVYgZGuc
+later on ^qVYgZGuc
 
 ? ^EyKImfF8
 
-Досуг и личные исследования — чтение из любопытства, свои вопросы ^8APAHgh4
+Leisure and personal research — reading out of curiosity, my own questions ^8APAHgh4
 
-В работе: одна под дело,
-одна для досуга ^sG7Aj6hO
+In progress: one for work,
+one for leisure ^sG7Aj6hO
 
-Deep Work · Каспаров ^6ygdPDlX
+Deep Work · On Revolution ^6ygdPDlX
 
-чтение ^mq314Wlr
+reading ^mq314Wlr
 
-Очередь с полки ^XAfhF7Oy
+Queue from the shelf ^XAfhF7Oy
 
-13 книг для досуга · порядок по
-трём признакам ^v9IOhuwS
+12 books for leisure · ordered by
+three criteria ^v9IOhuwS
 
-чтение ^GiGtUchF
+reading ^GiGtUchF
 
-Программа Фуко ^D0pwV8vN
+Foucault programme ^D0pwV8vN
 
-вход — «Надзирать и
-наказывать» ^KQoCny6C
+entry — Discipline and Punish ^KQoCny6C
 
-чтение ^6fPYLnWI
+reading ^6fPYLnWI
 
-Художественное ^Qd0v9kma
+Fiction ^Qd0v9kma
 
-без правила ^NPC4Fzts
+no rule ^NPC4Fzts
 
-чтение ^ZFMtHL3k
+reading ^ZFMtHL3k
+
+? ^1yroD0Vt
+
+Dialectics ^xLhoFoXV
+
+entries: TRIZ,
+Veduta, Hegel ^EgSb21aB
+
+? ^kIfeS321
+
+Computer science ^bPMeTdAm
+
+SICP · Compilers (Aiken) ·
+place not decided ^tzbyMiUr
+
+role ^PTLCNvNt
+
+Kubernetes
+the hard way ^bWjOPWOV
+
+by hand, no bootstrapper,
+then CRI-O ^M4eFLO0B
+
+candidates —
+no place in the queue yet ^9mXvpXY9
+
+role ^NmGOFKhM
+
+cgroups v1 and v2 ^HHnoWt2I
+
+what differs, in detail ^ZMEfXQOB
+
+role ^p1YxlIs5
+
+kube-apiserver memory ^MrjtcNpS
+
+from heap to cgroups v2
+and OOM · 15 sessions ^5XbQxvyT
+
+role ^yAHD7nc6
+
+Kyverno internals ^rjhqkbIb
+
+10 sessions ^9rk2Zw78
+
+? ^mx5OOQrb
+
+History of computing ^W7dxbd98
+
+following references back
+from Kleppmann's chapters ^kvxdGGHm
+
+? ^AWF2aHWW
+
+Chess ^nEOa7sbv
+
+training in dialectics ^SkfC9mxy
 
 ## Element Links
 astqekj2: [[kleppmann-distributed-systems]]
@@ -201,7 +256,7 @@ w8HgPJ8Z: [[no-bullshit-guide-to-math-and-physics]]
 
 iUIya7nY: [[deep-work]]
 
-xRMn94Go: [[50-garden/sources/library/index|Библиотека]]
+xRMn94Go: [[50-garden/sources/library/index|Library]]
 
 YibQsU7U: [[discipline-and-punish]]
 
@@ -217,9 +272,9 @@ YibQsU7U: [[discipline-and-punish]]
    "id": "V6ECc8N9",
    "type": "text",
    "x": 28,
-   "y": 22,
-   "width": 343.7279052734375,
-   "height": 45,
+   "y": 22.0,
+   "width": 280.8,
+   "height": 45.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -239,9 +294,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Учебный план 2027",
-   "originalText": "Учебный план 2027",
-   "rawText": "Учебный план 2027",
+   "text": "Study plan 2027",
+   "originalText": "Study plan 2027",
+   "rawText": "Study plan 2027",
    "fontSize": 36,
    "fontFamily": 5,
    "textAlign": "left",
@@ -249,15 +304,15 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "a0"
+   "index": "b00"
   },
   {
    "id": "3AW6hUxi",
    "type": "text",
    "x": 28,
-   "y": 74,
-   "width": 599.6315307617188,
-   "height": 20,
+   "y": 74.0,
+   "width": 807.0400000000001,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#5c5f66",
    "backgroundColor": "transparent",
@@ -277,9 +332,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "ступень — курс с зачётом · ветвь — зачем учусь · окно — из какого времени",
-   "originalText": "ступень — курс с зачётом · ветвь — зачем учусь · окно — из какого времени",
-   "rawText": "ступень — курс с зачётом · ветвь — зачем учусь · окно — из какого времени",
+   "text": "step — a course with a pass criterion · branch — why I study · window — where the time comes from",
+   "originalText": "step — a course with a pass criterion · branch — why I study · window — where the time comes from",
+   "rawText": "step — a course with a pass criterion · branch — why I study · window — where the time comes from",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "left",
@@ -287,15 +342,15 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "a1"
+   "index": "b01"
   },
   {
    "id": "lvC93huz",
    "type": "text",
    "x": 880,
-   "y": 34,
-   "width": 101.11991882324219,
-   "height": 20,
+   "y": 34.0,
+   "width": 99.84,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#ec0e16",
    "backgroundColor": "transparent",
@@ -315,9 +370,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "редакция 0.2",
-   "originalText": "редакция 0.2",
-   "rawText": "редакция 0.2",
+   "text": "revision 0.3",
+   "originalText": "revision 0.3",
+   "rawText": "revision 0.3",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "left",
@@ -325,7 +380,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "a2"
+   "index": "b02"
   },
   {
    "id": "EyQDKKqo",
@@ -353,15 +408,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": true,
-   "index": "a3"
+   "index": "b03"
   },
   {
    "id": "nTSOGWxj",
    "type": "text",
    "x": 28,
-   "y": 352,
-   "width": 520.5116577148438,
-   "height": 30,
+   "y": 352.0,
+   "width": 474.24,
+   "height": 30.0,
    "angle": 0,
    "strokeColor": "#1971c2",
    "backgroundColor": "transparent",
@@ -381,9 +436,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Наука — распределённые системы в космосе",
-   "originalText": "Наука — распределённые системы в космосе",
-   "rawText": "Наука — распределённые системы в космосе",
+   "text": "Science — distributed systems in space",
+   "originalText": "Science — distributed systems in space",
+   "rawText": "Science — distributed systems in space",
    "fontSize": 24,
    "fontFamily": 5,
    "textAlign": "left",
@@ -391,7 +446,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "a4"
+   "index": "b04"
   },
   {
    "id": "0NAhTK9m",
@@ -399,7 +454,7 @@ YibQsU7U: [[discipline-and-punish]]
    "x": 10,
    "y": 816,
    "width": 1100,
-   "height": 226,
+   "height": 356,
    "angle": 0,
    "strokeColor": "#2f9e44",
    "backgroundColor": "#e3f6e6",
@@ -419,15 +474,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": true,
-   "index": "a5"
+   "index": "b05"
   },
   {
    "id": "tZNs3LRx",
    "type": "text",
    "x": 28,
-   "y": 830,
-   "width": 600.7195434570312,
-   "height": 30,
+   "y": 830.0,
+   "width": 736.32,
+   "height": 30.0,
    "angle": 0,
    "strokeColor": "#2f9e44",
    "backgroundColor": "transparent",
@@ -447,9 +502,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Роль — Kubernetes, Linux и контейнеры до ниточки",
-   "originalText": "Роль — Kubernetes, Linux и контейнеры до ниточки",
-   "rawText": "Роль — Kubernetes, Linux и контейнеры до ниточки",
+   "text": "Role — Kubernetes, Linux and containers, to the last detail",
+   "originalText": "Role — Kubernetes, Linux and containers, to the last detail",
+   "rawText": "Role — Kubernetes, Linux and containers, to the last detail",
    "fontSize": 24,
    "fontFamily": 5,
    "textAlign": "left",
@@ -457,7 +512,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "a6"
+   "index": "b06"
   },
   {
    "id": "BAINmfmK",
@@ -485,15 +540,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": true,
-   "index": "a7"
+   "index": "b07"
   },
   {
    "id": "xSa7uf1z",
    "type": "text",
    "x": 28,
-   "y": 126,
-   "width": 539.5916748046875,
-   "height": 30,
+   "y": 126.0,
+   "width": 474.24,
+   "height": 30.0,
    "angle": 0,
    "strokeColor": "#7048e8",
    "backgroundColor": "transparent",
@@ -513,9 +568,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Трансдисциплины — мыслительное мастерство",
-   "originalText": "Трансдисциплины — мыслительное мастерство",
-   "rawText": "Трансдисциплины — мыслительное мастерство",
+   "text": "Transdisciplines — mastery of thinking",
+   "originalText": "Transdisciplines — mastery of thinking",
+   "rawText": "Transdisciplines — mastery of thinking",
    "fontSize": 24,
    "fontFamily": 5,
    "textAlign": "left",
@@ -523,13 +578,13 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "a8"
+   "index": "b08"
   },
   {
    "id": "hN9nbaUX",
    "type": "rectangle",
    "x": 10,
-   "y": 1058,
+   "y": 1188,
    "width": 1100,
    "height": 210,
    "angle": 0,
@@ -551,15 +606,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": true,
-   "index": "a9"
+   "index": "b09"
   },
   {
    "id": "DE71JIkV",
    "type": "rectangle",
    "x": 10,
-   "y": 1284,
+   "y": 1414,
    "width": 1100,
-   "height": 210,
+   "height": 340,
    "angle": 0,
    "strokeColor": "#c2255c",
    "backgroundColor": "#fbe6ee",
@@ -579,15 +634,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": true,
-   "index": "a9V"
+   "index": "b0A"
   },
   {
    "id": "xDZB2b1y",
    "type": "text",
    "x": 28,
-   "y": 1072,
-   "width": 808.775390625,
-   "height": 30,
+   "y": 1202.0,
+   "width": 761.28,
+   "height": 30.0,
    "angle": 0,
    "strokeColor": "#e8590c",
    "backgroundColor": "transparent",
@@ -607,9 +662,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Longevity — как устроено тело, спорт, долгая функциональная жизнь",
-   "originalText": "Longevity — как устроено тело, спорт, долгая функциональная жизнь",
-   "rawText": "Longevity — как устроено тело, спорт, долгая функциональная жизнь",
+   "text": "Longevity — how the body works, sport, a long functional life",
+   "originalText": "Longevity — how the body works, sport, a long functional life",
+   "rawText": "Longevity — how the body works, sport, a long functional life",
    "fontSize": 24,
    "fontFamily": 5,
    "textAlign": "left",
@@ -617,7 +672,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aA"
+   "index": "b0B"
   },
   {
    "id": "DJvl9Rx9",
@@ -662,7 +717,7 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "aB"
+   "index": "b0C"
   },
   {
    "id": "zQIqjKQe",
@@ -707,7 +762,7 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "aC"
+   "index": "b0D"
   },
   {
    "id": "d0U06Q8P",
@@ -752,7 +807,7 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "aD"
+   "index": "b0E"
   },
   {
    "id": "x6EtzvLg",
@@ -797,7 +852,7 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "aE"
+   "index": "b0F"
   },
   {
    "id": "9jpoWsAB",
@@ -842,7 +897,7 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "aF"
+   "index": "b0G"
   },
   {
    "id": "XGMQEBlt",
@@ -887,7 +942,7 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "aG"
+   "index": "b0H"
   },
   {
    "id": "qXtyDyUq",
@@ -932,7 +987,7 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "aH"
+   "index": "b0I"
   },
   {
    "id": "SXbz7qq2",
@@ -977,7 +1032,7 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "aI"
+   "index": "b0J"
   },
   {
    "id": "7yIrSoo0",
@@ -1022,7 +1077,7 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "aJ"
+   "index": "b0K"
   },
   {
    "id": "astqekj2",
@@ -1052,15 +1107,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": "[[kleppmann-distributed-systems]]",
    "locked": false,
-   "index": "aK"
+   "index": "b0L"
   },
   {
    "id": "5OnvNJB1",
    "type": "text",
-   "x": 61.20804901123047,
+   "x": 77.44,
    "y": 440.6,
-   "width": 123.98390197753906,
-   "height": 60,
+   "width": 91.52000000000001,
+   "height": 60.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1082,9 +1137,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Клеппман:\nраспределённые\nсистемы",
-   "originalText": "Клеппман:\nраспределённые\nсистемы",
-   "rawText": "Клеппман:\nраспределённые\nсистемы",
+   "text": "Kleppmann:\nDistributed\nSystems",
+   "originalText": "Kleppmann:\nDistributed\nSystems",
+   "rawText": "Kleppmann:\nDistributed\nSystems",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1092,14 +1147,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aL"
+   "index": "b0M"
   },
   {
    "id": "fI779Na9",
    "type": "text",
-   "x": 50.413081359863284,
+   "x": 38.7,
    "y": 504.6,
-   "width": 145.57383728027344,
+   "width": 169.0,
    "height": 48.75,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -1122,9 +1177,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "курс Cambridge · гл. 1\nпрочитана, пишу\nзаготовку",
-   "originalText": "курс Cambridge · гл. 1\nпрочитана, пишу\nзаготовку",
-   "rawText": "курс Cambridge · гл. 1\nпрочитана, пишу\nзаготовку",
+   "text": "Cambridge course · 5 of 8\nchapters read · one note\nper chapter",
+   "originalText": "Cambridge course · 5 of 8\nchapters read · one note\nper chapter",
+   "rawText": "Cambridge course · 5 of 8\nchapters read · one note\nper chapter",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1132,14 +1187,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aM"
+   "index": "b0N"
   },
   {
    "id": "NTkcHGfn",
    "type": "rectangle",
-   "x": 166.4,
+   "x": 150.72,
    "y": 410,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -1162,15 +1217,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "aN"
+   "index": "b0O"
   },
   {
    "id": "d38EUfpo",
    "type": "text",
-   "x": 176.58402099609376,
-   "y": 414,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 159.72,
+   "y": 414.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1192,9 +1247,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1202,7 +1257,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aO"
+   "index": "b0P"
   },
   {
    "id": "f9KSAcEM",
@@ -1232,15 +1287,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "aP"
+   "index": "b0Q"
   },
   {
    "id": "XM9dRLMP",
    "type": "text",
-   "x": 261.80806121826174,
+   "x": 283.36,
    "y": 458.8,
-   "width": 159.58387756347656,
-   "height": 40,
+   "width": 116.48,
+   "height": 40.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1262,9 +1317,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Вход в орбитальную\nобласть",
-   "originalText": "Вход в орбитальную\nобласть",
-   "rawText": "Вход в орбитальную\nобласть",
+   "text": "Entering the\norbital domain",
+   "originalText": "Entering the\norbital domain",
+   "rawText": "Entering the\norbital domain",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1272,14 +1327,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aQ"
+   "index": "b0R"
   },
   {
    "id": "CxKtgpJa",
    "type": "text",
-   "x": 268.6830764770508,
+   "x": 260.48,
    "y": 502.8,
-   "width": 145.83384704589844,
+   "width": 162.24,
    "height": 32.5,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -1302,9 +1357,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "три статьи о сетях и\nвычислениях на орбите",
-   "originalText": "три статьи о сетях и\nвычислениях на орбите",
-   "rawText": "три статьи о сетях и\nвычислениях на орбите",
+   "text": "three papers on networks\nand computing in orbit",
+   "originalText": "three papers on networks\nand computing in orbit",
+   "rawText": "three papers on networks\nand computing in orbit",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1312,14 +1367,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aR"
+   "index": "b0S"
   },
   {
    "id": "OJboTPlo",
    "type": "rectangle",
-   "x": 384.8,
+   "x": 369.12,
    "y": 410,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -1342,15 +1397,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "aS"
+   "index": "b0T"
   },
   {
    "id": "qbOaHciU",
    "type": "text",
-   "x": 394.98402099609376,
-   "y": 414,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 378.12,
+   "y": 414.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1372,9 +1427,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1382,7 +1437,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aT"
+   "index": "b0U"
   },
   {
    "id": "mI9eOIFb",
@@ -1412,15 +1467,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "aU"
+   "index": "b0V"
   },
   {
    "id": "WjyhHQQU",
    "type": "text",
-   "x": 493.2800445556641,
+   "x": 514.24,
    "y": 458.8,
-   "width": 133.43991088867188,
-   "height": 40,
+   "width": 91.52000000000001,
+   "height": 40.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1442,9 +1497,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Воспроизведение\nрезультата",
-   "originalText": "Воспроизведение\nрезультата",
-   "rawText": "Воспроизведение\nрезультата",
+   "text": "Reproducing\na result",
+   "originalText": "Reproducing\na result",
+   "rawText": "Reproducing\na result",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1452,14 +1507,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aV"
+   "index": "b0W"
   },
   {
    "id": "cjkjZWPy",
    "type": "text",
-   "x": 484.0280838012696,
+   "x": 492.4,
    "y": 502.8,
-   "width": 151.94383239746094,
+   "width": 135.20000000000002,
    "height": 32.5,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -1482,9 +1537,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "объект выбираю пробой\nсборки",
-   "originalText": "объект выбираю пробой\nсборки",
-   "rawText": "объект выбираю пробой\nсборки",
+   "text": "the object is chosen\nby a trial build",
+   "originalText": "the object is chosen\nby a trial build",
+   "rawText": "the object is chosen\nby a trial build",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1492,14 +1547,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aW"
+   "index": "b0X"
   },
   {
    "id": "CjSvH6j3",
    "type": "rectangle",
-   "x": 603.2,
+   "x": 587.5200000000001,
    "y": 410,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -1522,15 +1577,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "aX"
+   "index": "b0Y"
   },
   {
    "id": "2KA953QQ",
    "type": "text",
-   "x": 613.3840209960938,
-   "y": 414,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 596.5200000000001,
+   "y": 414.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1552,9 +1607,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1562,14 +1617,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aY"
+   "index": "b0Z"
   },
   {
    "id": "swZEjDGV",
    "type": "text",
-   "x": 447.6950607299805,
-   "y": 382,
-   "width": 224.60987854003906,
+   "x": 443.0,
+   "y": 382.0,
+   "width": 234.0,
    "height": 18.75,
    "angle": 0,
    "strokeColor": "#ec0e16",
@@ -1590,9 +1645,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "рубеж · первая половина 2027",
-   "originalText": "рубеж · первая половина 2027",
-   "rawText": "рубеж · первая половина 2027",
+   "text": "milestone · first half of 2027",
+   "originalText": "milestone · first half of 2027",
+   "rawText": "milestone · first half of 2027",
    "fontSize": 15,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1600,7 +1655,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aZ"
+   "index": "b0a"
   },
   {
    "id": "Ym4LdtHP",
@@ -1630,15 +1685,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "aa"
+   "index": "b0b"
   },
   {
    "id": "LBFlPXm9",
    "type": "text",
-   "x": 722.2640518188477,
+   "x": 732.6400000000001,
    "y": 458.8,
-   "width": 112.27189636230469,
-   "height": 40,
+   "width": 91.52000000000001,
+   "height": 40.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1660,9 +1715,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Raft: статья и\nлабораторная",
-   "originalText": "Raft: статья и\nлабораторная",
-   "rawText": "Raft: статья и\nлабораторная",
+   "text": "Raft: paper\nand lab",
+   "originalText": "Raft: paper\nand lab",
+   "rawText": "Raft: paper\nand lab",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1670,14 +1725,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "ab"
+   "index": "b0c"
   },
   {
    "id": "OYnq6lg2",
    "type": "text",
-   "x": 711.7035736083985,
+   "x": 714.1800000000001,
    "y": 502.8,
-   "width": 133.39285278320312,
+   "width": 128.44,
    "height": 32.5,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -1700,9 +1755,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "MIT 6.5840 · второе\nполугодие",
-   "originalText": "MIT 6.5840 · второе\nполугодие",
-   "rawText": "MIT 6.5840 · второе\nполугодие",
+   "text": "MIT 6.5840 · second\nhalf of the year",
+   "originalText": "MIT 6.5840 · second\nhalf of the year",
+   "rawText": "MIT 6.5840 · second\nhalf of the year",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1710,14 +1765,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "ac"
+   "index": "b0d"
   },
   {
    "id": "o1JUi4gx",
    "type": "rectangle",
-   "x": 821.6,
+   "x": 805.9200000000001,
    "y": 410,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -1740,15 +1795,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "ad"
+   "index": "b0e"
   },
   {
    "id": "dVnY2fMn",
    "type": "text",
-   "x": 831.7840209960938,
-   "y": 414,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 814.9200000000001,
+   "y": 414.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1770,9 +1825,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1780,7 +1835,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "ae"
+   "index": "b0f"
   },
   {
    "id": "5Z1cgwdG",
@@ -1810,15 +1865,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "af"
+   "index": "b0g"
   },
   {
    "id": "S4A3nyAb",
    "type": "text",
-   "x": 914.0960662841798,
+   "x": 946.8800000000001,
    "y": 466.9,
-   "width": 165.40786743164062,
-   "height": 40,
+   "width": 99.84,
+   "height": 40.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1840,9 +1895,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Развилка: теория или\nремесло",
-   "originalText": "Развилка: теория или\nремесло",
-   "rawText": "Развилка: теория или\nремесло",
+   "text": "Fork: theory\nor craft",
+   "originalText": "Fork: theory\nor craft",
+   "rawText": "Fork: theory\nor craft",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1850,14 +1905,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "ag"
+   "index": "b0h"
   },
   {
    "id": "xQ6YFr6D",
    "type": "text",
-   "x": 921.5820663452149,
+   "x": 925.82,
    "y": 510.9,
-   "width": 150.4358673095703,
+   "width": 141.96,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -1880,9 +1935,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Cachin и др. либо DDIA",
-   "originalText": "Cachin и др. либо DDIA",
-   "rawText": "Cachin и др. либо DDIA",
+   "text": "Cachin et al. or DDIA",
+   "originalText": "Cachin et al. or DDIA",
+   "rawText": "Cachin et al. or DDIA",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1890,14 +1945,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "ah"
+   "index": "b0i"
   },
   {
    "id": "7QIHaifP",
    "type": "rectangle",
-   "x": 1040,
+   "x": 1024.32,
    "y": 410,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -1920,15 +1975,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "ai"
+   "index": "b0j"
   },
   {
    "id": "mRZNRNIo",
    "type": "text",
-   "x": 1050.1840209960938,
-   "y": 414,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 1033.32,
+   "y": 414.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -1950,9 +2005,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1960,7 +2015,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aj"
+   "index": "b0k"
   },
   {
    "id": "eEmTIptf",
@@ -1990,15 +2045,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "ak"
+   "index": "b0l"
   },
   {
    "id": "yLEZAYfB",
    "type": "text",
-   "x": 61.92006225585938,
+   "x": 98.24000000000001,
    "y": 646.9,
-   "width": 122.55987548828125,
-   "height": 20,
+   "width": 49.92,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2020,9 +2075,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Доказательства",
-   "originalText": "Доказательства",
-   "rawText": "Доказательства",
+   "text": "Proofs",
+   "originalText": "Proofs",
+   "rawText": "Proofs",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2030,14 +2085,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "al"
+   "index": "b0m"
   },
   {
    "id": "2UaBlhF5",
    "type": "text",
-   "x": 43.97159881591797,
+   "x": 48.84,
    "y": 670.9,
-   "width": 158.45680236816406,
+   "width": 148.72,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -2060,9 +2115,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Lamport 1978, затем FLP",
-   "originalText": "Lamport 1978, затем FLP",
-   "rawText": "Lamport 1978, затем FLP",
+   "text": "Lamport 1978, then FLP",
+   "originalText": "Lamport 1978, then FLP",
+   "rawText": "Lamport 1978, then FLP",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2070,14 +2125,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "am"
+   "index": "b0n"
   },
   {
    "id": "8w8thtk1",
    "type": "rectangle",
-   "x": 166.4,
+   "x": 150.72,
    "y": 596,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -2100,15 +2155,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "an"
+   "index": "b0o"
   },
   {
    "id": "lZed7YjO",
    "type": "text",
-   "x": 176.58402099609376,
-   "y": 600,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 159.72,
+   "y": 600.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2130,9 +2185,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2140,7 +2195,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "ao"
+   "index": "b0p"
   },
   {
    "id": "ZPuBQT0L",
@@ -2170,15 +2225,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "ap"
+   "index": "b0q"
   },
   {
    "id": "j2ulCKqX",
    "type": "text",
-   "x": 292.3200393676758,
+   "x": 304.16,
    "y": 636.9,
-   "width": 98.55992126464844,
-   "height": 40,
+   "width": 74.88,
+   "height": 40.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2200,9 +2255,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Орбитальная\nмеханика",
-   "originalText": "Орбитальная\nмеханика",
-   "rawText": "Орбитальная\nмеханика",
+   "text": "Orbital\nmechanics",
+   "originalText": "Orbital\nmechanics",
+   "rawText": "Orbital\nmechanics",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2210,14 +2265,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aq"
+   "index": "b0r"
   },
   {
    "id": "zxZ7RwDe",
    "type": "text",
-   "x": 270.5615707397461,
+   "x": 270.62,
    "y": 680.9,
-   "width": 142.0768585205078,
+   "width": 141.96,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -2240,9 +2295,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "TLE, SGP4, видимость",
-   "originalText": "TLE, SGP4, видимость",
-   "rawText": "TLE, SGP4, видимость",
+   "text": "TLE, SGP4, visibility",
+   "originalText": "TLE, SGP4, visibility",
+   "rawText": "TLE, SGP4, visibility",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2250,14 +2305,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "ar"
+   "index": "b0s"
   },
   {
    "id": "rxTZkm2E",
    "type": "rectangle",
-   "x": 384.8,
+   "x": 369.12,
    "y": 596,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -2280,15 +2335,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "as"
+   "index": "b0t"
   },
   {
    "id": "GLjCkaWM",
    "type": "text",
-   "x": 394.98402099609376,
-   "y": 600,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 378.12,
+   "y": 600.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2310,9 +2365,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2320,7 +2375,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "at"
+   "index": "b0u"
   },
   {
    "id": "kEGs78Ax",
@@ -2350,15 +2405,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "au"
+   "index": "b0v"
   },
   {
    "id": "Z7Z32Ff2",
    "type": "text",
-   "x": 508.60004425048834,
+   "x": 501.76,
    "y": 636.9,
-   "width": 102.79991149902344,
-   "height": 40,
+   "width": 116.48,
+   "height": 40.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2380,9 +2435,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Статистика\nэксперимента",
-   "originalText": "Статистика\nэксперимента",
-   "rawText": "Статистика\nэксперимента",
+   "text": "Statistics for\nexperiments",
+   "originalText": "Statistics for\nexperiments",
+   "rawText": "Statistics for\nexperiments",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2390,14 +2445,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "av"
+   "index": "b0w"
   },
   {
    "id": "mhAPbVia",
    "type": "text",
-   "x": 492.575553894043,
+   "x": 492.4,
    "y": 680.9,
-   "width": 134.84889221191406,
+   "width": 135.20000000000002,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -2420,9 +2475,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "когда пойдут графики",
-   "originalText": "когда пойдут графики",
-   "rawText": "когда пойдут графики",
+   "text": "when the plots begin",
+   "originalText": "when the plots begin",
+   "rawText": "when the plots begin",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2430,14 +2485,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "aw"
+   "index": "b0x"
   },
   {
    "id": "2I6JuXsS",
    "type": "rectangle",
-   "x": 603.2,
+   "x": 587.5200000000001,
    "y": 596,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -2460,15 +2515,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "ax"
+   "index": "b0y"
   },
   {
    "id": "9S427YWN",
    "type": "text",
-   "x": 613.3840209960938,
-   "y": 600,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 596.5200000000001,
+   "y": 600.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2490,9 +2545,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2500,7 +2555,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "ay"
+   "index": "b0z"
   },
   {
    "id": "JXF480rC",
@@ -2530,15 +2585,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "az"
+   "index": "b10"
   },
   {
    "id": "0j6qKT8F",
    "type": "text",
-   "x": 757.3920196533204,
+   "x": 761.7600000000001,
    "y": 646.9,
-   "width": 42.015960693359375,
-   "height": 20,
+   "width": 33.28,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2570,14 +2625,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b00"
+   "index": "b11"
   },
   {
    "id": "FlIvdfxn",
    "type": "text",
-   "x": 734.0635513305665,
+   "x": 717.5600000000001,
    "y": 670.9,
-   "width": 88.67289733886719,
+   "width": 121.68,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -2600,9 +2655,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "вместе с Raft",
-   "originalText": "вместе с Raft",
-   "rawText": "вместе с Raft",
+   "text": "together with Raft",
+   "originalText": "together with Raft",
+   "rawText": "together with Raft",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2610,14 +2665,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b01"
+   "index": "b12"
   },
   {
    "id": "igounatU",
    "type": "rectangle",
-   "x": 821.6,
+   "x": 805.9200000000001,
    "y": 596,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -2640,15 +2695,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b02"
+   "index": "b13"
   },
   {
    "id": "2Gbc45GR",
    "type": "text",
-   "x": 831.7840209960938,
-   "y": 600,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 814.9200000000001,
+   "y": 600.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2670,9 +2725,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2680,7 +2735,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b03"
+   "index": "b14"
   },
   {
    "id": "s8WxnZcm",
@@ -2710,15 +2765,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b04"
+   "index": "b15"
   },
   {
    "id": "0jyZuXwW",
    "type": "text",
-   "x": 516.7600555419922,
+   "x": 510.08,
    "y": 932.8,
-   "width": 86.47988891601562,
-   "height": 20,
+   "width": 99.84,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2750,14 +2805,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b05"
+   "index": "b16"
   },
   {
    "id": "XfovN0bX",
    "type": "text",
-   "x": 483.9695892333985,
+   "x": 489.02,
    "y": 956.8,
-   "width": 152.06082153320312,
+   "width": 141.96,
    "height": 32.5,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -2780,9 +2835,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "сети контейнеров, затем\neBPF",
-   "originalText": "сети контейнеров, затем\neBPF",
-   "rawText": "сети контейнеров, затем\neBPF",
+   "text": "container networking,\nthen eBPF",
+   "originalText": "container networking,\nthen eBPF",
+   "rawText": "container networking,\nthen eBPF",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2790,7 +2845,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b06"
+   "index": "b17"
   },
   {
    "id": "F48bVgNY",
@@ -2820,15 +2875,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b07"
+   "index": "b18"
   },
   {
    "id": "zjAW0np1",
    "type": "text",
-   "x": 614.4360214233399,
-   "y": 892,
-   "width": 26.327957153320312,
-   "height": 15,
+   "x": 615.12,
+   "y": 892.0,
+   "width": 24.96,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2850,9 +2905,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "роль",
-   "originalText": "роль",
-   "rawText": "роль",
+   "text": "role",
+   "originalText": "role",
+   "rawText": "role",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2860,7 +2915,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b08"
+   "index": "b19"
   },
   {
    "id": "fueUrzhQ",
@@ -2890,15 +2945,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b09"
+   "index": "b1A"
   },
   {
    "id": "MKxOLk2U",
    "type": "text",
-   "x": 737.7360290527345,
+   "x": 736.8000000000001,
    "y": 932.8,
-   "width": 81.32794189453125,
-   "height": 20,
+   "width": 83.2,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -2930,14 +2985,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0A"
+   "index": "b1B"
   },
   {
    "id": "cozfWmju",
    "type": "text",
-   "x": 724.6190551757813,
+   "x": 727.7,
    "y": 956.8,
-   "width": 107.5618896484375,
+   "width": 101.4,
    "height": 32.5,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -2960,9 +3015,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "маршрут · 0 из 11\nуровней",
-   "originalText": "маршрут · 0 из 11\nуровней",
-   "rawText": "маршрут · 0 из 11\nуровней",
+   "text": "route · 0 of 11\nlevels",
+   "originalText": "route · 0 of 11\nlevels",
+   "rawText": "route · 0 of 11\nlevels",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -2970,7 +3025,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0B"
+   "index": "b1C"
   },
   {
    "id": "I2ALtxPQ",
@@ -3000,15 +3055,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0C"
+   "index": "b1D"
   },
   {
    "id": "t6lJl5Gb",
    "type": "text",
-   "x": 832.8360214233398,
-   "y": 892,
-   "width": 26.327957153320312,
-   "height": 15,
+   "x": 833.52,
+   "y": 892.0,
+   "width": 24.96,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3030,9 +3085,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "роль",
-   "originalText": "роль",
-   "rawText": "роль",
+   "text": "role",
+   "originalText": "role",
+   "rawText": "role",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3040,7 +3095,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0D"
+   "index": "b1E"
   },
   {
    "id": "Tz93skJY",
@@ -3070,15 +3125,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0E"
+   "index": "b1F"
   },
   {
    "id": "F2ACT7BD",
    "type": "text",
-   "x": 97.9440658569336,
+   "x": 111.24000000000001,
    "y": 220.8,
-   "width": 159.7118682861328,
-   "height": 20,
+   "width": 133.12,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3100,9 +3155,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Системное мышление",
-   "originalText": "Системное мышление",
-   "rawText": "Системное мышление",
+   "text": "Systems thinking",
+   "originalText": "Systems thinking",
+   "rawText": "Systems thinking",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3110,14 +3165,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0F"
+   "index": "b1G"
   },
   {
    "id": "3bjUHhlI",
    "type": "text",
-   "x": 63.185643005371105,
+   "x": 76.4,
    "y": 244.8,
-   "width": 229.2287139892578,
+   "width": 202.8,
    "height": 32.5,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -3140,9 +3195,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "программа МИМ · своё расписание, с\nянваря 2027",
-   "originalText": "программа МИМ · своё расписание, с\nянваря 2027",
-   "rawText": "программа МИМ · своё расписание, с\nянваря 2027",
+   "text": "MIM programme · own timetable,\nfrom January 2027",
+   "originalText": "MIM programme · own timetable,\nfrom January 2027",
+   "rawText": "MIM programme · own timetable,\nfrom January 2027",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3150,14 +3205,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0G"
+   "index": "b1H"
   },
   {
    "id": "sqCBbwmY",
    "type": "rectangle",
-   "x": 275.6,
+   "x": 259.92,
    "y": 184,
-   "width": 46,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -3180,15 +3235,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0H"
+   "index": "b1I"
   },
   {
    "id": "6lUYmOzu",
    "type": "text",
-   "x": 285.7840209960938,
-   "y": 188,
-   "width": 25.6319580078125,
-   "height": 15,
+   "x": 268.92,
+   "y": 188.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3210,9 +3265,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "утро",
-   "originalText": "утро",
-   "rawText": "утро",
+   "text": "morning",
+   "originalText": "morning",
+   "rawText": "morning",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3220,13 +3275,13 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0I"
+   "index": "b1J"
   },
   {
    "id": "zHtg5UYX",
    "type": "rectangle",
    "x": 26,
-   "y": 1142,
+   "y": 1272,
    "width": 303.6,
    "height": 96,
    "angle": 0,
@@ -3250,15 +3305,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": "[[outlive]]",
    "locked": false,
-   "index": "b0J"
+   "index": "b1K"
   },
   {
    "id": "XDutDevg",
    "type": "text",
-   "x": 106.28007202148439,
-   "y": 1174.9,
-   "width": 143.03985595703125,
-   "height": 20,
+   "x": 102.92000000000002,
+   "y": 1304.9,
+   "width": 149.76,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3280,9 +3335,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Как устроено тело",
-   "originalText": "Как устроено тело",
-   "rawText": "Как устроено тело",
+   "text": "How the body works",
+   "originalText": "How the body works",
+   "rawText": "How the body works",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3290,14 +3345,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0K"
+   "index": "b1L"
   },
   {
    "id": "3sPs2b2w",
    "type": "text",
-   "x": 120.45705871582032,
-   "y": 1198.9,
-   "width": 114.68588256835938,
+   "x": 103.44000000000001,
+   "y": 1328.9,
+   "width": 148.72,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -3320,9 +3375,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Outlive, затем Lifespan",
-   "originalText": "Outlive, затем Lifespan",
-   "rawText": "Outlive, затем Lifespan",
+   "text": "Outlive, then Lifespan",
+   "originalText": "Outlive, then Lifespan",
+   "rawText": "Outlive, then Lifespan",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3330,14 +3385,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0L"
+   "index": "b1M"
   },
   {
    "id": "rVn8QCcv",
    "type": "rectangle",
-   "x": 263.0,
-   "y": 1130,
-   "width": 58.6,
+   "x": 259.92,
+   "y": 1260,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -3360,15 +3415,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0M"
+   "index": "b1N"
   },
   {
    "id": "HnW6Ca5E",
    "type": "text",
-   "x": 263.0,
-   "y": 1134,
-   "width": 58.6,
-   "height": 15,
+   "x": 268.92,
+   "y": 1264.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3390,9 +3445,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "чтение",
-   "originalText": "чтение",
-   "rawText": "чтение",
+   "text": "reading",
+   "originalText": "reading",
+   "rawText": "reading",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3400,7 +3455,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0N"
+   "index": "b1O"
   },
   {
    "id": "yhSqFtJZ",
@@ -3430,15 +3485,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0O"
+   "index": "b1P"
   },
   {
    "id": "chzpYXbx",
    "type": "text",
-   "x": 810.1441040039062,
+   "x": 814.2,
    "y": 782.9,
-   "width": 257.7117919921875,
-   "height": 40,
+   "width": 249.60000000000002,
+   "height": 40.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3460,9 +3515,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Сети: маршрутизация, перегрузка,\nочереди",
-   "originalText": "Сети: маршрутизация, перегрузка,\nочереди",
-   "rawText": "Сети: маршрутизация, перегрузка,\nочереди",
+   "text": "Networks: routing, congestion,\nqueues",
+   "originalText": "Networks: routing, congestion,\nqueues",
+   "rawText": "Networks: routing, congestion,\nqueues",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3470,14 +3525,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0P"
+   "index": "b1Q"
   },
   {
    "id": "HqFU6H2b",
    "type": "text",
-   "x": 816.1111145019531,
+   "x": 800.42,
    "y": 826.9,
-   "width": 245.77777099609375,
+   "width": 277.16,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -3500,9 +3555,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "путь на iximiuz · нужны и науке, и роли",
-   "originalText": "путь на iximiuz · нужны и науке, и роли",
-   "rawText": "путь на iximiuz · нужны и науке, и роли",
+   "text": "iximiuz path · needed by science and role",
+   "originalText": "iximiuz path · needed by science and role",
+   "rawText": "iximiuz path · needed by science and role",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3510,7 +3565,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0Q"
+   "index": "b1R"
   },
   {
    "id": "ojtrft94",
@@ -3540,15 +3595,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0R"
+   "index": "b1S"
   },
   {
    "id": "7B61WBGT",
    "type": "text",
-   "x": 1049.8360214233398,
-   "y": 752,
-   "width": 26.327957153320312,
-   "height": 15,
+   "x": 1050.52,
+   "y": 752.0,
+   "width": 24.96,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3570,9 +3625,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "роль",
-   "originalText": "роль",
-   "rawText": "роль",
+   "text": "role",
+   "originalText": "role",
+   "rawText": "role",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3580,14 +3635,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0S"
+   "index": "b1T"
   },
   {
    "id": "yan2TjeJ",
    "type": "text",
    "x": 28,
-   "y": 1536,
-   "width": 1121.654296875,
+   "y": 1796.0,
+   "width": 858.0,
    "height": 18.75,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -3608,9 +3663,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "окна: утро · роль · чтение · выходной · ? — не названо;  красная рамка — текущая ступень · пунктир — не решено",
-   "originalText": "окна: утро · роль · чтение · выходной · ? — не названо;  красная рамка — текущая ступень · пунктир — не решено",
-   "rawText": "окна: утро · роль · чтение · выходной · ? — не названо;  красная рамка — текущая ступень · пунктир — не решено",
+   "text": "windows: morning · role · reading · weekend · ? — not named;  red border — current step · dashed — not decided",
+   "originalText": "windows: morning · role · reading · weekend · ? — not named;  red border — current step · dashed — not decided",
+   "rawText": "windows: morning · role · reading · weekend · ? — not named;  red border — current step · dashed — not decided",
    "fontSize": 15,
    "fontFamily": 5,
    "textAlign": "left",
@@ -3618,7 +3673,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0T"
+   "index": "b1U"
   },
   {
    "id": "TY6NZ61w",
@@ -3648,15 +3703,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0U"
+   "index": "b1V"
   },
   {
    "id": "seNOuyKC",
    "type": "text",
-   "x": 53.86405487060547,
+   "x": 56.64,
    "y": 914.6,
-   "width": 138.67189025878906,
-   "height": 40,
+   "width": 133.12,
+   "height": 40.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3678,9 +3733,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Исследование под\nзадачу",
-   "originalText": "Исследование под\nзадачу",
-   "rawText": "Исследование под\nзадачу",
+   "text": "Research for\nthe task at hand",
+   "originalText": "Research for\nthe task at hand",
+   "rawText": "Research for\nthe task at hand",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3688,14 +3743,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0V"
+   "index": "b1W"
   },
   {
    "id": "cltXTSBX",
    "type": "text",
-   "x": 57.478579711914065,
+   "x": 52.22,
    "y": 958.6,
-   "width": 131.44284057617188,
+   "width": 141.96,
    "height": 48.75,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -3718,9 +3773,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "тему задаёт текущая\nзадача: читаю, затем\nпишу",
-   "originalText": "тему задаёт текущая\nзадача: читаю, затем\nпишу",
-   "rawText": "тему задаёт текущая\nзадача: читаю, затем\nпишу",
+   "text": "the current task sets\nthe topic: reading,\nthen writing",
+   "originalText": "the current task sets\nthe topic: reading,\nthen writing",
+   "rawText": "the current task sets\nthe topic: reading,\nthen writing",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3728,7 +3783,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0W"
+   "index": "b1X"
   },
   {
    "id": "XhyMYCiL",
@@ -3758,15 +3813,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0X"
+   "index": "b1Y"
   },
   {
    "id": "o7lXetmp",
    "type": "text",
-   "x": 177.63602142333983,
-   "y": 892,
-   "width": 26.327957153320312,
-   "height": 15,
+   "x": 178.32,
+   "y": 892.0,
+   "width": 24.96,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3788,9 +3843,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "роль",
-   "originalText": "роль",
-   "rawText": "роль",
+   "text": "role",
+   "originalText": "role",
+   "rawText": "role",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3798,7 +3853,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0Y"
+   "index": "b1Z"
   },
   {
    "id": "SW5iC0VT",
@@ -3843,15 +3898,15 @@ YibQsU7U: [[discipline-and-punish]]
    "endBinding": null,
    "startArrowhead": null,
    "endArrowhead": "arrow",
-   "index": "b0Z"
+   "index": "b1a"
   },
   {
    "id": "leBBvWRI",
    "type": "text",
-   "x": 281.12405548095705,
-   "y": 922,
-   "width": 119.95188903808594,
-   "height": 35,
+   "x": 290.14000000000004,
+   "y": 922.0,
+   "width": 101.92,
+   "height": 35.0,
    "angle": 0,
    "strokeColor": "#5c5f66",
    "backgroundColor": "transparent",
@@ -3871,9 +3926,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "задачи нет —\nзапасная очередь",
-   "originalText": "задачи нет —\nзапасная очередь",
-   "rawText": "задачи нет —\nзапасная очередь",
+   "text": "no task —\nfallback queue",
+   "originalText": "no task —\nfallback queue",
+   "rawText": "no task —\nfallback queue",
    "fontSize": 14,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3881,7 +3936,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0a"
+   "index": "b1b"
   },
   {
    "id": "w8HgPJ8Z",
@@ -3911,15 +3966,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": "[[no-bullshit-guide-to-math-and-physics]]",
    "locked": false,
-   "index": "b0b"
+   "index": "b1c"
   },
   {
    "id": "JhCc4gIp",
    "type": "text",
-   "x": 733.5760559082032,
+   "x": 732.6400000000001,
    "y": 306.8,
-   "width": 89.64788818359375,
-   "height": 20,
+   "width": 91.52000000000001,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -3941,9 +3996,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Математика",
-   "originalText": "Математика",
-   "rawText": "Математика",
+   "text": "Mathematics",
+   "originalText": "Mathematics",
+   "rawText": "Mathematics",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3951,14 +4006,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0c"
+   "index": "b1d"
   },
   {
    "id": "lvBPXipk",
    "type": "text",
-   "x": 695.9086059570313,
+   "x": 710.8000000000001,
    "y": 330.8,
-   "width": 164.9827880859375,
+   "width": 135.20000000000002,
    "height": 32.5,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -3981,9 +4036,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Савов · в очереди за\nвоспроизведением",
-   "originalText": "Савов · в очереди за\nвоспроизведением",
-   "rawText": "Савов · в очереди за\nвоспроизведением",
+   "text": "Savov · queued after\nthe reproduction",
+   "originalText": "Savov · queued after\nthe reproduction",
+   "rawText": "Savov · queued after\nthe reproduction",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -3991,7 +4046,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0d"
+   "index": "b1e"
   },
   {
    "id": "sBOByVEr",
@@ -4021,15 +4076,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0e"
+   "index": "b1f"
   },
   {
    "id": "ALPnWH97",
    "type": "text",
-   "x": 852.5540023803711,
-   "y": 272,
-   "width": 5.5919952392578125,
-   "height": 15,
+   "x": 852.23,
+   "y": 272.0,
+   "width": 6.24,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4061,7 +4116,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0f"
+   "index": "b1g"
   },
   {
    "id": "B7yPtvFU",
@@ -4091,15 +4146,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0g"
+   "index": "b1h"
   },
   {
    "id": "2NccoyrX",
    "type": "text",
-   "x": 969.8640182495117,
+   "x": 967.68,
    "y": 306.8,
-   "width": 53.87196350097656,
-   "height": 20,
+   "width": 58.24,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4121,9 +4176,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Физика",
-   "originalText": "Физика",
-   "rawText": "Физика",
+   "text": "Physics",
+   "originalText": "Physics",
+   "rawText": "Physics",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4131,14 +4186,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0h"
+   "index": "b1i"
   },
   {
    "id": "fYBLaPyj",
    "type": "text",
-   "x": 941.8425720214843,
+   "x": 949.4799999999999,
    "y": 330.8,
-   "width": 109.91485595703125,
+   "width": 94.64,
    "height": 32.5,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -4161,9 +4216,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "в очереди · после\nматематики",
-   "originalText": "в очереди · после\nматематики",
-   "rawText": "в очереди · после\nматематики",
+   "text": "queued · after\nmathematics",
+   "originalText": "queued · after\nmathematics",
+   "rawText": "queued · after\nmathematics",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4171,7 +4226,7 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0i"
+   "index": "b1j"
   },
   {
    "id": "WmfBMfWh",
@@ -4201,15 +4256,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0j"
+   "index": "b1k"
   },
   {
    "id": "r5CEPyJb",
    "type": "text",
-   "x": 1070.954002380371,
-   "y": 272,
-   "width": 5.5919952392578125,
-   "height": 15,
+   "x": 1070.63,
+   "y": 272.0,
+   "width": 6.24,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4241,14 +4296,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0k"
+   "index": "b1l"
   },
   {
    "id": "kV42j4YH",
    "type": "text",
-   "x": 660.1255493164062,
-   "y": 234,
-   "width": 433.87445068359375,
+   "x": 593.76,
+   "y": 234.0,
+   "width": 500.24,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -4269,9 +4324,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "основания: нужны аспирантуре, тренируют мышление, объясняют мир",
-   "originalText": "основания: нужны аспирантуре, тренируют мышление, объясняют мир",
-   "rawText": "основания: нужны аспирантуре, тренируют мышление, объясняют мир",
+   "text": "foundations: needed for graduate school, train thinking, explain the world",
+   "originalText": "foundations: needed for graduate school, train thinking, explain the world",
+   "rawText": "foundations: needed for graduate school, train thinking, explain the world",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "right",
@@ -4279,13 +4334,13 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0l"
+   "index": "b1m"
   },
   {
    "id": "GOj5Ylmu",
    "type": "rectangle",
    "x": 462.8,
-   "y": 1142,
+   "y": 1272,
    "width": 194.4,
    "height": 96,
    "angle": 0,
@@ -4309,15 +4364,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0m"
+   "index": "b1n"
   },
   {
    "id": "VL8skHQD",
    "type": "text",
-   "x": 523.6240310668945,
-   "y": 1174.9,
-   "width": 72.75193786621094,
-   "height": 20,
+   "x": 510.08,
+   "y": 1304.9,
+   "width": 99.84,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4339,9 +4394,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "Биохимия",
-   "originalText": "Биохимия",
-   "rawText": "Биохимия",
+   "text": "Biochemistry",
+   "originalText": "Biochemistry",
+   "rawText": "Biochemistry",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4349,14 +4404,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0n"
+   "index": "b1o"
   },
   {
    "id": "qVYgZGuc",
    "type": "text",
-   "x": 518.5820465087891,
-   "y": 1198.9,
-   "width": 82.83590698242188,
+   "x": 532.96,
+   "y": 1328.9,
+   "width": 54.08,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -4379,9 +4434,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "text": "впоследствии",
-   "originalText": "впоследствии",
-   "rawText": "впоследствии",
+   "text": "later on",
+   "originalText": "later on",
+   "rawText": "later on",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4389,13 +4444,13 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0o"
+   "index": "b1p"
   },
   {
    "id": "lbG3UEBY",
    "type": "rectangle",
    "x": 624.7,
-   "y": 1130,
+   "y": 1260,
    "width": 24.5,
    "height": 23,
    "angle": 0,
@@ -4419,15 +4474,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794930631577,
    "link": null,
    "locked": false,
-   "index": "b0p"
+   "index": "b1q"
   },
   {
    "id": "EyKImfF8",
    "type": "text",
-   "x": 634.1540023803711,
-   "y": 1134,
-   "width": 5.5919952392578125,
-   "height": 15,
+   "x": 633.83,
+   "y": 1264.0,
+   "width": 6.24,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4459,15 +4514,15 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0q"
+   "index": "b1r"
   },
   {
    "id": "8APAHgh4",
    "type": "text",
    "x": 28,
-   "y": 1298,
-   "width": 829.1993408203125,
-   "height": 30,
+   "y": 1428.0,
+   "width": 923.52,
+   "height": 30.0,
    "angle": 0,
    "strokeColor": "#c2255c",
    "backgroundColor": "transparent",
@@ -4487,9 +4542,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "Досуг и личные исследования — чтение из любопытства, свои вопросы",
-   "originalText": "Досуг и личные исследования — чтение из любопытства, свои вопросы",
-   "rawText": "Досуг и личные исследования — чтение из любопытства, свои вопросы",
+   "text": "Leisure and personal research — reading out of curiosity, my own questions",
+   "originalText": "Leisure and personal research — reading out of curiosity, my own questions",
+   "rawText": "Leisure and personal research — reading out of curiosity, my own questions",
    "fontSize": 24,
    "fontFamily": 5,
    "textAlign": "left",
@@ -4497,13 +4552,13 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0r"
+   "index": "b1s"
   },
   {
    "id": "iUIya7nY",
    "type": "rectangle",
    "x": 26,
-   "y": 1368,
+   "y": 1498,
    "width": 250,
    "height": 96,
    "angle": 0,
@@ -4527,15 +4582,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": "[[deep-work]]",
    "locked": false,
-   "index": "b0s"
+   "index": "b1t"
   },
   {
    "id": "sG7Aj6hO",
    "type": "text",
-   "x": 49.736083984375,
-   "y": 1390.9,
-   "width": 202.52783203125,
-   "height": 40,
+   "x": 42.84,
+   "y": 1520.9,
+   "width": 216.32,
+   "height": 40.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4557,9 +4612,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "В работе: одна под дело,\nодна для досуга",
-   "originalText": "В работе: одна под дело,\nодна для досуга",
-   "rawText": "В работе: одна под дело,\nодна для досуга",
+   "text": "In progress: one for work,\none for leisure",
+   "originalText": "In progress: one for work,\none for leisure",
+   "rawText": "In progress: one for work,\none for leisure",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4567,14 +4622,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0t"
+   "index": "b1u"
   },
   {
    "id": "6ygdPDlX",
    "type": "text",
-   "x": 58.934104919433594,
-   "y": 1434.9,
-   "width": 184.1317901611328,
+   "x": 66.5,
+   "y": 1564.9,
+   "width": 169.0,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -4597,9 +4652,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "Deep Work · Каспаров",
-   "originalText": "Deep Work · Каспаров",
-   "rawText": "Deep Work · Каспаров",
+   "text": "Deep Work · On Revolution",
+   "originalText": "Deep Work · On Revolution",
+   "rawText": "Deep Work · On Revolution",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4607,14 +4662,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0u"
+   "index": "b1v"
   },
   {
    "id": "TgkC8sg0",
    "type": "rectangle",
-   "x": 209.4,
-   "y": 1356,
-   "width": 58.6,
+   "x": 206.32,
+   "y": 1486,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -4637,15 +4692,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "index": "b0v"
+   "index": "b1w"
   },
   {
    "id": "mq314Wlr",
    "type": "text",
-   "x": 219.96803588867186,
-   "y": 1360,
-   "width": 37.46392822265625,
-   "height": 15,
+   "x": 215.32,
+   "y": 1490.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4667,9 +4722,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "чтение",
-   "originalText": "чтение",
-   "rawText": "чтение",
+   "text": "reading",
+   "originalText": "reading",
+   "rawText": "reading",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4677,13 +4732,13 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0w"
+   "index": "b1x"
   },
   {
    "id": "xRMn94Go",
    "type": "rectangle",
    "x": 298,
-   "y": 1368,
+   "y": 1498,
    "width": 250,
    "height": 96,
    "angle": 0,
@@ -4705,17 +4760,17 @@ YibQsU7U: [[discipline-and-punish]]
    "isDeleted": false,
    "boundElements": [],
    "updated": 1794934505604,
-   "link": "[[50-garden/sources/library/index|Библиотека]]",
+   "link": "[[50-garden/sources/library/index|Library]]",
    "locked": false,
-   "index": "b0x"
+   "index": "b1y"
   },
   {
    "id": "XAfhF7Oy",
    "type": "text",
-   "x": 358.92005157470703,
-   "y": 1392.8,
-   "width": 128.15989685058594,
-   "height": 20,
+   "x": 339.8,
+   "y": 1522.8,
+   "width": 166.4,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4737,9 +4792,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "Очередь с полки",
-   "originalText": "Очередь с полки",
-   "rawText": "Очередь с полки",
+   "text": "Queue from the shelf",
+   "originalText": "Queue from the shelf",
+   "rawText": "Queue from the shelf",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4747,14 +4802,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0y"
+   "index": "b1z"
   },
   {
    "id": "v9IOhuwS",
    "type": "text",
-   "x": 317.48560333251953,
-   "y": 1416.8,
-   "width": 211.02879333496094,
+   "x": 311.46,
+   "y": 1546.8,
+   "width": 223.08,
    "height": 32.5,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -4777,9 +4832,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "13 книг для досуга · порядок по\nтрём признакам",
-   "originalText": "13 книг для досуга · порядок по\nтрём признакам",
-   "rawText": "13 книг для досуга · порядок по\nтрём признакам",
+   "text": "12 books for leisure · ordered by\nthree criteria",
+   "originalText": "12 books for leisure · ordered by\nthree criteria",
+   "rawText": "12 books for leisure · ordered by\nthree criteria",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4787,14 +4842,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b0z"
+   "index": "b20"
   },
   {
    "id": "7O1CpVgt",
    "type": "rectangle",
-   "x": 481.4,
-   "y": 1356,
-   "width": 58.6,
+   "x": 478.32,
+   "y": 1486,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -4817,15 +4872,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "index": "b10"
+   "index": "b21"
   },
   {
    "id": "GiGtUchF",
    "type": "text",
-   "x": 491.96803588867186,
-   "y": 1360,
-   "width": 37.46392822265625,
-   "height": 15,
+   "x": 487.32,
+   "y": 1490.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4847,9 +4902,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "чтение",
-   "originalText": "чтение",
-   "rawText": "чтение",
+   "text": "reading",
+   "originalText": "reading",
+   "rawText": "reading",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4857,13 +4912,13 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b11"
+   "index": "b22"
   },
   {
    "id": "YibQsU7U",
    "type": "rectangle",
    "x": 570,
-   "y": 1368,
+   "y": 1498,
    "width": 250,
    "height": 96,
    "angle": 0,
@@ -4887,15 +4942,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": "[[discipline-and-punish]]",
    "locked": false,
-   "index": "b12"
+   "index": "b23"
   },
   {
    "id": "D0pwV8vN",
    "type": "text",
-   "x": 632.9760589599609,
-   "y": 1392.8,
-   "width": 124.04788208007812,
-   "height": 20,
+   "x": 620.12,
+   "y": 1522.8,
+   "width": 149.76,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -4917,9 +4972,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "Программа Фуко",
-   "originalText": "Программа Фуко",
-   "rawText": "Программа Фуко",
+   "text": "Foucault programme",
+   "originalText": "Foucault programme",
+   "rawText": "Foucault programme",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4927,15 +4982,15 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b13"
+   "index": "b24"
   },
   {
    "id": "KQoCny6C",
    "type": "text",
-   "x": 627.3805541992188,
-   "y": 1416.8,
-   "width": 135.2388916015625,
-   "height": 32.5,
+   "x": 596.98,
+   "y": 1554.925,
+   "width": 196.04000000000002,
+   "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
    "backgroundColor": "transparent",
@@ -4957,9 +5012,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "вход — «Надзирать и\nнаказывать»",
-   "originalText": "вход — «Надзирать и\nнаказывать»",
-   "rawText": "вход — «Надзирать и\nнаказывать»",
+   "text": "entry — Discipline and Punish",
+   "originalText": "entry — Discipline and Punish",
+   "rawText": "entry — Discipline and Punish",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -4967,14 +5022,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b14"
+   "index": "b25"
   },
   {
    "id": "M9VwEDha",
    "type": "rectangle",
-   "x": 753.4,
-   "y": 1356,
-   "width": 58.6,
+   "x": 750.3199999999999,
+   "y": 1486,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -4997,15 +5052,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "index": "b15"
+   "index": "b26"
   },
   {
    "id": "6fPYLnWI",
    "type": "text",
-   "x": 763.9680358886719,
-   "y": 1360,
-   "width": 37.46392822265625,
-   "height": 15,
+   "x": 759.3199999999999,
+   "y": 1490.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -5027,9 +5082,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "чтение",
-   "originalText": "чтение",
-   "rawText": "чтение",
+   "text": "reading",
+   "originalText": "reading",
+   "rawText": "reading",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -5037,13 +5092,13 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b16"
+   "index": "b27"
   },
   {
    "id": "f3ZJuzu5",
    "type": "rectangle",
    "x": 842,
-   "y": 1368,
+   "y": 1498,
    "width": 250,
    "height": 96,
    "angle": 0,
@@ -5067,15 +5122,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "index": "b17"
+   "index": "b28"
   },
   {
    "id": "Qd0v9kma",
    "type": "text",
-   "x": 905.0960540771484,
-   "y": 1400.9,
-   "width": 123.80789184570312,
-   "height": 20,
+   "x": 937.88,
+   "y": 1530.9,
+   "width": 58.24,
+   "height": 20.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -5097,9 +5152,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "Художественное",
-   "originalText": "Художественное",
-   "rawText": "Художественное",
+   "text": "Fiction",
+   "originalText": "Fiction",
+   "rawText": "Fiction",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -5107,14 +5162,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b18"
+   "index": "b29"
   },
   {
    "id": "NPC4Fzts",
    "type": "text",
-   "x": 928.9750442504883,
-   "y": 1424.9,
-   "width": 76.04991149902344,
+   "x": 943.34,
+   "y": 1554.9,
+   "width": 47.32,
    "height": 16.25,
    "angle": 0,
    "strokeColor": "#5c5f66",
@@ -5137,9 +5192,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "без правила",
-   "originalText": "без правила",
-   "rawText": "без правила",
+   "text": "no rule",
+   "originalText": "no rule",
+   "rawText": "no rule",
    "fontSize": 13,
    "fontFamily": 5,
    "textAlign": "center",
@@ -5147,14 +5202,14 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b19"
+   "index": "b2A"
   },
   {
    "id": "GZziJ8Gf",
    "type": "rectangle",
-   "x": 1025.4,
-   "y": 1356,
-   "width": 58.6,
+   "x": 1022.32,
+   "y": 1486,
+   "width": 61.68,
    "height": 23,
    "angle": 0,
    "strokeColor": "#1e1e1e",
@@ -5177,15 +5232,15 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "index": "b1A"
+   "index": "b2B"
   },
   {
    "id": "ZFMtHL3k",
    "type": "text",
-   "x": 1035.968035888672,
-   "y": 1360,
-   "width": 37.46392822265625,
-   "height": 15,
+   "x": 1031.3200000000002,
+   "y": 1490.0,
+   "width": 43.68,
+   "height": 15.0,
    "angle": 0,
    "strokeColor": "#1e1e1e",
    "backgroundColor": "transparent",
@@ -5207,9 +5262,9 @@ YibQsU7U: [[discipline-and-punish]]
    "updated": 1794934505604,
    "link": null,
    "locked": false,
-   "text": "чтение",
-   "originalText": "чтение",
-   "rawText": "чтение",
+   "text": "reading",
+   "originalText": "reading",
+   "rawText": "reading",
    "fontSize": 12,
    "fontFamily": 5,
    "textAlign": "center",
@@ -5217,7 +5272,1530 @@ YibQsU7U: [[discipline-and-punish]]
    "containerId": null,
    "autoResize": true,
    "lineHeight": 1.25,
-   "index": "b1B"
+   "index": "b2C"
+  },
+  {
+   "id": "IkRN4lnx",
+   "type": "rectangle",
+   "x": 350,
+   "y": 196,
+   "width": 194,
+   "height": 96,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#fffdf8",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "dashed",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "Lw3MTHGu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1019286221,
+   "version": 2,
+   "versionNonce": 335867724,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2D"
+  },
+  {
+   "id": "DFJMhu8G",
+   "type": "rectangle",
+   "x": 512,
+   "y": 184,
+   "width": 24,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#dee2e6",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "Lw3MTHGu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 399134857,
+   "version": 2,
+   "versionNonce": 1709381747,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2E"
+  },
+  {
+   "id": "1yroD0Vt",
+   "type": "text",
+   "x": 520.88,
+   "y": 188,
+   "width": 6.24,
+   "height": 15.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "Lw3MTHGu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 2053055537,
+   "version": 2,
+   "versionNonce": 1933511317,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "?",
+   "originalText": "?",
+   "rawText": "?",
+   "fontSize": 12,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2F"
+  },
+  {
+   "id": "xLhoFoXV",
+   "type": "text",
+   "x": 405.4,
+   "y": 215.75,
+   "width": 83.2,
+   "height": 20.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "Lw3MTHGu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1879956708,
+   "version": 2,
+   "versionNonce": 2114005553,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "Dialectics",
+   "originalText": "Dialectics",
+   "rawText": "Dialectics",
+   "fontSize": 16,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2G"
+  },
+  {
+   "id": "EgSb21aB",
+   "type": "text",
+   "x": 399.68,
+   "y": 239.75,
+   "width": 94.64,
+   "height": 32.5,
+   "angle": 0,
+   "strokeColor": "#5c5f66",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "Lw3MTHGu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 2102975337,
+   "version": 2,
+   "versionNonce": 2023279052,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "entries: TRIZ,\nVeduta, Hegel",
+   "originalText": "entries: TRIZ,\nVeduta, Hegel",
+   "rawText": "entries: TRIZ,\nVeduta, Hegel",
+   "fontSize": 13,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2H"
+  },
+  {
+   "id": "JfDfrNHu",
+   "type": "rectangle",
+   "x": 900,
+   "y": 608,
+   "width": 194,
+   "height": 108,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#fffdf8",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "dashed",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "KSgm9zCu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1906614738,
+   "version": 2,
+   "versionNonce": 1209621599,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2I"
+  },
+  {
+   "id": "P1IMRxD5",
+   "type": "rectangle",
+   "x": 1062,
+   "y": 596,
+   "width": 24,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#dee2e6",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "KSgm9zCu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1694346059,
+   "version": 2,
+   "versionNonce": 18796759,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2J"
+  },
+  {
+   "id": "kIfeS321",
+   "type": "text",
+   "x": 1070.88,
+   "y": 600,
+   "width": 6.24,
+   "height": 15.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "KSgm9zCu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 80431889,
+   "version": 2,
+   "versionNonce": 1361252043,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "?",
+   "originalText": "?",
+   "rawText": "?",
+   "fontSize": 12,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2K"
+  },
+  {
+   "id": "bPMeTdAm",
+   "type": "text",
+   "x": 930.44,
+   "y": 633.75,
+   "width": 133.12,
+   "height": 20.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "KSgm9zCu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 128476016,
+   "version": 2,
+   "versionNonce": 1014222401,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "Computer science",
+   "originalText": "Computer science",
+   "rawText": "Computer science",
+   "fontSize": 16,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2L"
+  },
+  {
+   "id": "tzbyMiUr",
+   "type": "text",
+   "x": 909.12,
+   "y": 657.75,
+   "width": 175.76000000000002,
+   "height": 32.5,
+   "angle": 0,
+   "strokeColor": "#5c5f66",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "KSgm9zCu"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1914161966,
+   "version": 2,
+   "versionNonce": 588141566,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "SICP · Compilers (Aiken) ·\nplace not decided",
+   "originalText": "SICP · Compilers (Aiken) ·\nplace not decided",
+   "rawText": "SICP · Compilers (Aiken) ·\nplace not decided",
+   "fontSize": 13,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2M"
+  },
+  {
+   "id": "AgUfckZZ",
+   "type": "rectangle",
+   "x": 900,
+   "y": 900,
+   "width": 194,
+   "height": 112,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#fffdf8",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "aQFIpO88"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 795564716,
+   "version": 2,
+   "versionNonce": 641711964,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2N"
+  },
+  {
+   "id": "99HynKxG",
+   "type": "rectangle",
+   "x": 1043.04,
+   "y": 888,
+   "width": 42.96,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "aQFIpO88"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 377669897,
+   "version": 2,
+   "versionNonce": 530222888,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2O"
+  },
+  {
+   "id": "PTLCNvNt",
+   "type": "text",
+   "x": 1052.04,
+   "y": 892,
+   "width": 24.96,
+   "height": 15.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "aQFIpO88"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 290827573,
+   "version": 2,
+   "versionNonce": 919381745,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "role",
+   "originalText": "role",
+   "rawText": "role",
+   "fontSize": 12,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2P"
+  },
+  {
+   "id": "bWjOPWOV",
+   "type": "text",
+   "x": 947.08,
+   "y": 917.75,
+   "width": 99.84,
+   "height": 40.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "aQFIpO88"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1312103371,
+   "version": 2,
+   "versionNonce": 792714146,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "Kubernetes\nthe hard way",
+   "originalText": "Kubernetes\nthe hard way",
+   "rawText": "Kubernetes\nthe hard way",
+   "fontSize": 16,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2Q"
+  },
+  {
+   "id": "M4eFLO0B",
+   "type": "text",
+   "x": 912.5,
+   "y": 961.75,
+   "width": 169.0,
+   "height": 32.5,
+   "angle": 0,
+   "strokeColor": "#5c5f66",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "aQFIpO88"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 155268347,
+   "version": 2,
+   "versionNonce": 2061165693,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "by hand, no bootstrapper,\nthen CRI-O",
+   "originalText": "by hand, no bootstrapper,\nthen CRI-O",
+   "rawText": "by hand, no bootstrapper,\nthen CRI-O",
+   "fontSize": 13,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2R"
+  },
+  {
+   "id": "CZ4EIxTQ",
+   "type": "arrow",
+   "x": 879.2,
+   "y": 956,
+   "width": 17,
+   "height": 0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 2
+   },
+   "seed": 1523924911,
+   "version": 2,
+   "versionNonce": 1651019400,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     17,
+     0
+    ]
+   ],
+   "lastCommittedPoint": null,
+   "startBinding": null,
+   "endBinding": null,
+   "startArrowhead": null,
+   "endArrowhead": "arrow",
+   "index": "b2S"
+  },
+  {
+   "id": "9mXvpXY9",
+   "type": "text",
+   "x": 250.0,
+   "y": 1068,
+   "width": 182.0,
+   "height": 35.0,
+   "angle": 0,
+   "strokeColor": "#5c5f66",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1267547153,
+   "version": 2,
+   "versionNonce": 1932007487,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "candidates —\nno place in the queue yet",
+   "originalText": "candidates —\nno place in the queue yet",
+   "rawText": "candidates —\nno place in the queue yet",
+   "fontSize": 14,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2T"
+  },
+  {
+   "id": "IJXvCZa1",
+   "type": "rectangle",
+   "x": 463,
+   "y": 1034,
+   "width": 194,
+   "height": 108,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#fffdf8",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "dashed",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "6vlUcSsm"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1107260238,
+   "version": 2,
+   "versionNonce": 160032874,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2U"
+  },
+  {
+   "id": "ry4EkmhO",
+   "type": "rectangle",
+   "x": 606.04,
+   "y": 1022,
+   "width": 42.96,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "6vlUcSsm"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1094814699,
+   "version": 2,
+   "versionNonce": 1351235893,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2V"
+  },
+  {
+   "id": "NmGOFKhM",
+   "type": "text",
+   "x": 615.04,
+   "y": 1026,
+   "width": 24.96,
+   "height": 15.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "6vlUcSsm"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1070191208,
+   "version": 2,
+   "versionNonce": 340472499,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "role",
+   "originalText": "role",
+   "rawText": "role",
+   "fontSize": 12,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2W"
+  },
+  {
+   "id": "HHnoWt2I",
+   "type": "text",
+   "x": 489.28,
+   "y": 1067.875,
+   "width": 141.44,
+   "height": 20.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "6vlUcSsm"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 2012241164,
+   "version": 2,
+   "versionNonce": 1675602301,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "cgroups v1 and v2",
+   "originalText": "cgroups v1 and v2",
+   "rawText": "cgroups v1 and v2",
+   "fontSize": 16,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2X"
+  },
+  {
+   "id": "ZMEfXQOB",
+   "type": "text",
+   "x": 482.26,
+   "y": 1091.875,
+   "width": 155.48000000000002,
+   "height": 16.25,
+   "angle": 0,
+   "strokeColor": "#5c5f66",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "6vlUcSsm"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 204345289,
+   "version": 2,
+   "versionNonce": 37491288,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "what differs, in detail",
+   "originalText": "what differs, in detail",
+   "rawText": "what differs, in detail",
+   "fontSize": 13,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2Y"
+  },
+  {
+   "id": "LGGRDtjD",
+   "type": "rectangle",
+   "x": 681.2,
+   "y": 1034,
+   "width": 194,
+   "height": 108,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#fffdf8",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "dashed",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "nLnK1KnX"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 222692222,
+   "version": 2,
+   "versionNonce": 2007665281,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2Z"
+  },
+  {
+   "id": "5D07FI0B",
+   "type": "rectangle",
+   "x": 824.24,
+   "y": 1022,
+   "width": 42.96,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "nLnK1KnX"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1466546781,
+   "version": 2,
+   "versionNonce": 348090335,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2a"
+  },
+  {
+   "id": "p1YxlIs5",
+   "type": "text",
+   "x": 833.24,
+   "y": 1026,
+   "width": 24.96,
+   "height": 15.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "nLnK1KnX"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 490597156,
+   "version": 2,
+   "versionNonce": 962455948,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "role",
+   "originalText": "role",
+   "rawText": "role",
+   "fontSize": 12,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2b"
+  },
+  {
+   "id": "MrjtcNpS",
+   "type": "text",
+   "x": 690.84,
+   "y": 1059.75,
+   "width": 174.72,
+   "height": 20.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "nLnK1KnX"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1070505105,
+   "version": 2,
+   "versionNonce": 1451957655,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "kube-apiserver memory",
+   "originalText": "kube-apiserver memory",
+   "rawText": "kube-apiserver memory",
+   "fontSize": 16,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2c"
+  },
+  {
+   "id": "5XbQxvyT",
+   "type": "text",
+   "x": 700.46,
+   "y": 1083.75,
+   "width": 155.48000000000002,
+   "height": 32.5,
+   "angle": 0,
+   "strokeColor": "#5c5f66",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "nLnK1KnX"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 894292767,
+   "version": 2,
+   "versionNonce": 1408660816,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "from heap to cgroups v2\nand OOM · 15 sessions",
+   "originalText": "from heap to cgroups v2\nand OOM · 15 sessions",
+   "rawText": "from heap to cgroups v2\nand OOM · 15 sessions",
+   "fontSize": 13,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2d"
+  },
+  {
+   "id": "Q7YqYqju",
+   "type": "rectangle",
+   "x": 900,
+   "y": 1034,
+   "width": 194,
+   "height": 108,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#fffdf8",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "dashed",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "bcYcmZPj"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1470964730,
+   "version": 2,
+   "versionNonce": 949270762,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2e"
+  },
+  {
+   "id": "t8iMOXUr",
+   "type": "rectangle",
+   "x": 1043.04,
+   "y": 1022,
+   "width": 42.96,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "bcYcmZPj"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 954187918,
+   "version": 2,
+   "versionNonce": 1206328413,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2f"
+  },
+  {
+   "id": "yAHD7nc6",
+   "type": "text",
+   "x": 1052.04,
+   "y": 1026,
+   "width": 24.96,
+   "height": 15.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "bcYcmZPj"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1988973177,
+   "version": 2,
+   "versionNonce": 1159374346,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "role",
+   "originalText": "role",
+   "rawText": "role",
+   "fontSize": 12,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2g"
+  },
+  {
+   "id": "rjhqkbIb",
+   "type": "text",
+   "x": 926.28,
+   "y": 1067.875,
+   "width": 141.44,
+   "height": 20.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "bcYcmZPj"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1733587786,
+   "version": 2,
+   "versionNonce": 1239698858,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "Kyverno internals",
+   "originalText": "Kyverno internals",
+   "rawText": "Kyverno internals",
+   "fontSize": 16,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2h"
+  },
+  {
+   "id": "9rk2Zw78",
+   "type": "text",
+   "x": 959.82,
+   "y": 1091.875,
+   "width": 74.36,
+   "height": 16.25,
+   "angle": 0,
+   "strokeColor": "#5c5f66",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "bcYcmZPj"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1453714123,
+   "version": 2,
+   "versionNonce": 754999725,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "10 sessions",
+   "originalText": "10 sessions",
+   "rawText": "10 sessions",
+   "fontSize": 13,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2i"
+  },
+  {
+   "id": "eWqyKiHy",
+   "type": "rectangle",
+   "x": 26,
+   "y": 1628,
+   "width": 250,
+   "height": 96,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#fffdf8",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "dashed",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "rQwcq3ws"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 275830217,
+   "version": 2,
+   "versionNonce": 1064206255,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2j"
+  },
+  {
+   "id": "lJN3yws5",
+   "type": "rectangle",
+   "x": 244,
+   "y": 1616,
+   "width": 24,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#dee2e6",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "rQwcq3ws"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1357444977,
+   "version": 2,
+   "versionNonce": 640978001,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2k"
+  },
+  {
+   "id": "mx5OOQrb",
+   "type": "text",
+   "x": 252.88,
+   "y": 1620,
+   "width": 6.24,
+   "height": 15.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "rQwcq3ws"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1824408845,
+   "version": 2,
+   "versionNonce": 192577247,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "?",
+   "originalText": "?",
+   "rawText": "?",
+   "fontSize": 12,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2l"
+  },
+  {
+   "id": "W7dxbd98",
+   "type": "text",
+   "x": 67.8,
+   "y": 1647.75,
+   "width": 166.4,
+   "height": 20.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "rQwcq3ws"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 855839182,
+   "version": 2,
+   "versionNonce": 168252616,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "History of computing",
+   "originalText": "History of computing",
+   "rawText": "History of computing",
+   "fontSize": 16,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2m"
+  },
+  {
+   "id": "kvxdGGHm",
+   "type": "text",
+   "x": 66.5,
+   "y": 1671.75,
+   "width": 169.0,
+   "height": 32.5,
+   "angle": 0,
+   "strokeColor": "#5c5f66",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "rQwcq3ws"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 885094078,
+   "version": 2,
+   "versionNonce": 275838895,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "following references back\nfrom Kleppmann's chapters",
+   "originalText": "following references back\nfrom Kleppmann's chapters",
+   "rawText": "following references back\nfrom Kleppmann's chapters",
+   "fontSize": 13,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2n"
+  },
+  {
+   "id": "NP1oD2Mq",
+   "type": "rectangle",
+   "x": 298,
+   "y": 1628,
+   "width": 250,
+   "height": 96,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#fffdf8",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "dashed",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "TBvGVput"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 516441213,
+   "version": 2,
+   "versionNonce": 1603045175,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2o"
+  },
+  {
+   "id": "DnCjic5t",
+   "type": "rectangle",
+   "x": 516,
+   "y": 1616,
+   "width": 24,
+   "height": 23,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "#dee2e6",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "TBvGVput"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1026152559,
+   "version": 2,
+   "versionNonce": 1014611297,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "index": "b2p"
+  },
+  {
+   "id": "AWF2aHWW",
+   "type": "text",
+   "x": 524.88,
+   "y": 1620,
+   "width": 6.24,
+   "height": 15.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "TBvGVput"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1038968636,
+   "version": 2,
+   "versionNonce": 1996534797,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "?",
+   "originalText": "?",
+   "rawText": "?",
+   "fontSize": 12,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2q"
+  },
+  {
+   "id": "nEOa7sbv",
+   "type": "text",
+   "x": 402.2,
+   "y": 1655.875,
+   "width": 41.6,
+   "height": 20.0,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "TBvGVput"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1689249244,
+   "version": 2,
+   "versionNonce": 51337305,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "Chess",
+   "originalText": "Chess",
+   "rawText": "Chess",
+   "fontSize": 16,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2r"
+  },
+  {
+   "id": "SkfC9mxy",
+   "type": "text",
+   "x": 348.64,
+   "y": 1679.875,
+   "width": 148.72,
+   "height": 16.25,
+   "angle": 0,
+   "strokeColor": "#5c5f66",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [
+    "TBvGVput"
+   ],
+   "frameId": null,
+   "roundness": null,
+   "seed": 979954564,
+   "version": 2,
+   "versionNonce": 1255354364,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1794930631577,
+   "link": null,
+   "locked": false,
+   "text": "training in dialectics",
+   "originalText": "training in dialectics",
+   "rawText": "training in dialectics",
+   "fontSize": 13,
+   "fontFamily": 5,
+   "textAlign": "center",
+   "verticalAlign": "top",
+   "containerId": null,
+   "autoResize": true,
+   "lineHeight": 1.25,
+   "index": "b2s"
   }
  ],
  "appState": {
