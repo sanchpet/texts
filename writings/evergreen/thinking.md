@@ -12,7 +12,7 @@ tags:
   - development
 description: What thinking is and why learn to think
 cover: "[[thompson-big-sur.jpg]]"
-translation: machine
+translation:
 formerly:
   - en/evergreen/myshlenie
 original: "[[myshlenie]]"
