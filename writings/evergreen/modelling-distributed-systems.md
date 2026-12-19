@@ -7,8 +7,8 @@ sources:
   - "[[kleppmann-distributed-systems|Distributed Systems]]"
 description: What a model of a distributed system is built from
 original: "[[modelirovanie-raspredelennyh-sistem]]"
-published: 2026-12-19
-revised: 2026-12-19
+published: 2026-11-22
+revised: 2026-11-22
 revision: 1
 ---
 

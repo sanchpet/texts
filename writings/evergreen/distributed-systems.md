@@ -7,8 +7,8 @@ sources:
   - "[[kleppmann-distributed-systems|Distributed Systems]]"
 description: A short introduction to the theory of distributed systems
 original: "[[raspredelennye-sistemy]]"
-published: 2026-12-19
-revised: 2026-12-19
+published: 2026-11-21
+revised: 2026-11-21
 revision: 1
 ---
 
