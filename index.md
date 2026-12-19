@@ -18,4 +18,4 @@ I also practise *slow reading*, and as part of that practice I love collecting [
 
 ---
 
-[[50-garden/stream|stream]] [[50-garden/colophon|colophon]] [github](https://github.com/sanchpet/sanch.pet)
+[[50-garden/stream|stream]] [[50-garden/colophon|colophon]] [github](https://github.com/sanchpet/sanch.pet) [ru](https://ru.sanch.pet/)
