@@ -25,13 +25,14 @@ actions:
     command: obsidian-shellcommands:shell-command-gardennote01
 ```
 
-Linearizability is a *consistency model* applied to *distributed systems* that implies that any client performing an operation on the system sees it's "up-to-date" state. 
+Linearizability is a *consistency model* applied to *replicated systems*. 
+that implies that any client performing an operation on the system sees it's "up-to-date" state. 
 
 This model widens *read-after-write* consistency. While read-after-write refers to reads and writes made by same client, linearizability expands this to all clients that communicate with a replicated system.
 
-Linearizability is defined in terms or *real time*[^1]. Linearizability does not rely on *happens-before* relation and on *concurrency*. In fact, this helps resolving the problem of applying consistency for concrurrent operations, breaking them into sequential order by using real time of start and finish of operations[^2]. 
+Linearizability is defined in terms or *real time*[^1]. Linearizability does not rely on *happens-before* relation and on *concurrency*. In fact, this helps resolving the problem of applying consistency for concrurrent (in terms of happens-before relation) operations, breaking them into sequential order by using real time of start and finish of operations[^2]. 
 
-Linearizability says, that if any client finished a write operation, then any other client that starts a read operation later should read back latest value. It also states that if any client finished and operation and read a value, no other client that starts reading later should read a later value. For operations that overlap in real time[^3] there is no expected outcome: it is allowed to read both old and new value if a read operation overlaps with write operation.
+Linearizability says, that if any client finished a write operation, then any other client that starts a read operation later should read back latest value. It also states that if any client finished and operation and read a value, no other client that starts reading later should read an older value (basically, linearizability does not allow operations go backwards in time). For operations that overlap in real time[^3] there is no expected outcome: it is allowed to read both old and new value if a read operation overlaps with write operation.
 
 ## Linearizability in replication algorithms
 
@@ -40,15 +41,15 @@ Plain quorum does not provide linearizability, which is demonstrated on this exa
 /// diagram 
 
 ### ABD quorums
-ABD quorums make use of active *read repair* performed by the client. Any operation is required to make get of the value from quorum and write back an latest value-timestamp pair to replicas that reported old values. Only after that get operation is considered finished. This is also performed before set operation.
+ABD quorums make use of active *read repair* performed by the client. Read operation is required to make get of the value from quorum and write back an latest value-timestamp pair to replicas that reported old values. Only after that get operation is considered finished. 
 
 This fixes plain quorum problem for get operations, because after an actual value was read by any client, the same client ensures that now every quorum member keep this actual value.
 
-To resolve parallel set operations that can have same timestamps, unique client's id also attached to the request (and two writes with same timestamp still can have total ordering by their node IDs, as with the case of Lamport clock). This makes get and set linearizable for any number of nodes.
+To make this work for multiple nodes pefrorming set operations, their timestamps must reflect the real-time ordering of operations. This is ensured by having each $\text{set}$ operation first get latest timestamp from a quorum, and quorum is guaranteed to contain at least one replica that observed completed set opreation. The logical timestamp for the set opreation is an increment of maximum timestamp received from quorum, providing required ordering of timestamps.
+
+To resolve overlapping set operations that can have same timestamps, unique client's id also attached to the request. Then, similarly to the Lamport timestamps, later get opreation can put records with same timestamps in total order by their node IDs. This makes get and set linearizable for any number of nodes.
 
 This algorithm assumes that *blind-write*[^4] is acceptable.
-
-This works for *blind-write* when last value gets overwritten.
 
 ```dataviewjs
 await dv.view("20-library/pipeline/views/text-sources");
