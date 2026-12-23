@@ -33,44 +33,46 @@ actions:
     command: obsidian-shellcommands:shell-command-gardennote01
 ```
 
-Linearizability is a *consistency model* applied to *replicated systems*[^5]. It states following:
-- Every opreation takes some time: it has *start* time and *finish* time (in terms of real time), and takes effect **atomically** sometime in between;
-- All operations behave as if executed on **single copy** of the data, even if system has multiple repicas;
-- This leads to that any operation in system returns "up-to-date" values.
+Linearizability is a *consistency model* applied to *replicated systems*[^5]. It states the following:
+- Every operation takes some time: it has a. *start* time and a *finish* time (in terms of real time), and takes effect **atomically** sometime in between;
+- All operations behave as if executed on a **single copy** of the data, even if the system has multiple replicas;
+- As a consequence, any operation in the system returns "up-to-date" values.
 
 The main purpose of linearizability is to guarantee that clients do not read *stale* values. This model widens *read-after-write* consistency, which is defined for reads and writes made by same client. Linearizability expands this to all clients that communicate with a replicated system.
 
-As comes from definition, linearizability is defined in terms or *real time*[^1]. There is a clear distinction from logical time: linearizability does not rely on *happens-before* relation and on *concurrency*. This helps resolving the problem of defining consistency for concrurrent (in terms of happens-before relation) operations[^2], breaking them into sequential order by using real time of start and finish of operations (except operations overlapping in time). 
+As comes from definition, linearizability is defined in terms of *real time*[^1]. There is a clear distinction from logical time: linearizability does not rely on *happens-before* relation and on *concurrency*. This helps resolving the problem of defining consistency for concurrent (in terms of happens-before relation) operations[^2], breaking them into sequential order by using real time of start and finish of operations (except operations overlapping in time). 
 
 In linearizability, an operation:
 - **Starts** at the moment when it is requested by the client;
-- **Finishes**, when it's result is returned to the client;
-- Takes effect **after** another operation, if it's start time is greater than the other operation's finish time;
+- **Finishes**, when its result is returned to the client;
+- Takes effect **after** another operation, if its start time is greater than the other operation's finish time;
 - **Overlaps** (mutally) with another operation, if it started after the other operation that did not finish yet[^3].
 
 Consistency for operations in terms of linearizability:
-- If any client finished $\text{set}(x,v_1)$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ or a later value as a result;
-- If any client finished $\text{get}(x) \rightarrow v_1$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ or a later value as a result;
+- If any client finished $\text{set}(x,v_1)$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ **or a later value** as a result;
+- If any client finished $\text{get}(x) \rightarrow v_1$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ **or a later value** as a result;
 - If operations overlap, both results $v_0$,$v_1$ are acceptable.
 
-Basically, linearizability does not allow operations "go backwards" in time: if any read in system got new value, all reads coming next can not receive older values. Overlapping operations can have both outcomes, because by definition operation takes effect atomically sometime between start and finish, but don't know when exactly.
+Basically, linearizability does not allow operations to "go backwards" in time: if any read in system got new value, all reads coming next can not receive older values. Overlapping operations can have both outcomes, because by definition operation takes effect atomically sometime between start and finish, but it is not known when exactly.
 
 ## Linearizability in replication algorithms
 ### Plain quorums
-[[quorum|Quorum]] can provide read-after-write consistency. But plain quorum does not provide linearizability. This is demonstrated on this example given my Martin Kleppmann in his course on Distributed Systems:
-![[quorum-not-linearizable.svg|Quorum reads and writes that are not linearizable]]
-Client 1 sets $x$ to $v_1$, but because of network conditions write on $A$ happens successfuly, and $B$ and $C$ did not write anything yet. While this $\text{set}$ operation is in progress, two other clients start reading. Client 2 gets a value from quorum $\{A,B\}$, receives $\{(t_1,v_1),(t_0,v_0)\}$, and determines $v_1$ to be the actual value based on attached timestamps. After client 2's read has finished, client 3 get a value from quorum $\{B,C\}$ and receives $v_0$ from both replicas.
+[[quorum|Quorum]] can provide read-after-write consistency. But plain quorum does not provide linearizability. This is demonstrated on this example given by Martin Kleppmann in his [[kleppmann-distributed-systems|course on Distributed Systems]]:
 
-In this scenario client 3 observed an older value than client 2, even though in the real-time order his operation took effect after client 2's. That's a violation in a linearizable system[^6].
+![[quorum-not-linearizable.svg|Quorum reads and writes that are not linearizable]]
+
+Client 1 sets $x$ to $v_1$, but because of network conditions write on $A$ happens successfuly, and $B$ and $C$ did not write anything yet. While this $\text{set}$ operation is in progress, two other clients start reading. Client 2 gets a value from quorum $\{A,B\}$, receives $\{(t_1,v_1),(t_0,v_0)\}$, and determines $v_1$ to be the latest value based on attached timestamps. After client 2's read has finished, client 3 gets a value from quorum $\{B,C\}$ and receives $v_0$ from both replicas.
+
+In this scenario client 3 observed an older value than client 2, even though in the real-time order his operation took effect after client 2's. For a a linearizable system, that's a violation[^6].
 
 ### ABD quorums
 ABD quorums make use of active *read repair* performed by the client. Read operation is required to $\text{get}$ the value from quorum and write back the latest value-timestamp pair to replicas that reported old values. Only after that $\text{get}$ operation is considered finished. 
 
-This fixes plain quorum problem for $\text{get}$ operations, because after an actual value was read by any client, the same client ensures that now every quorum member keeps this actual value. This means that any other quorum asked by another client will have at least one member with latest value.
+This fixes plain quorum problem for $\text{get}$ operations, because after a latest value was read by any client, the same client ensures that now every quorum member keeps this value. This means that any other quorum asked by another client will have at least one member with latest value.
 
-To make this work for multiple nodes pefrorming $\text{set}$ operations, their timestamps must reflect the real-time ordering of operations. This is ensured by having each $\text{set}$ operation first $\text{get}$ latest timestamp from a quorum, which is guaranteed to contain at least one replica that observed completed $\text{set}$ opreation. The logical timestamp for the $\text{set}$ opreation is an increment of maximum timestamp received from quorum, providing required ordering of timestamps.
+To make this work for multiple nodes pefrorming $\text{set}$ operations, their timestamps must reflect the real-time ordering of operations. This is ensured by having each $\text{set}$ operation first $\text{get}$ latest timestamp from a quorum, which is guaranteed to contain at least one replica that observed completed $\text{set}$ operation. The logical timestamp for the $\text{set}$ operation is an increment of maximum timestamp received from quorum, providing required ordering of timestamps.
 
-To resolve overlapping $\text{set}$ operations that still can legitimately have same timestamps, unique client's ID is also attached to the request. Then, similarly to the Lamport timestamps, later $\text{get}$ opreation can put records with same timestamps in total order by their node IDs. 
+To resolve overlapping $\text{set}$ operations that still can legitimately have same timestamps, unique client's ID is also attached to the request. Then, similarly to the Lamport timestamps, later $\text{get}$ operation can put records with same timestamps in total order by their node IDs. 
 
 This makes $\text{get}$ and $\text{set}$ linearizable for any number of nodes. But this algorithm assumes that *blind-write*[^4] is acceptable. This can be resolved with total-order broadcast and linearizable compare-and-swap.
 ```dataviewjs
@@ -87,4 +89,4 @@ await dv.view("20-library/pipeline/views/text-sources");
 
 [^5]: Also applies to shared memory on one machine, because multi-core memory is not linearizable by default. Even a single computer with multiple cores behaves a bit like a replicated system.
 
-[^6]: We can note that relations between $\text{get}$ and both $\text{set}$ operations violated nothing, since they overlapped
+[^6]: We can note that relations between $\text{set}$ and both $\text{get}$ operations violated nothing, since they overlapped.
