@@ -57,23 +57,22 @@ Basically, linearizability does not allow operations "go backwards" in time: if 
 
 ## Linearizability in replication algorithms
 ### Plain quorums
-[[quorum|Quorum]] can provide read-after-write consistency. But plain quorum does not provide linearizability.
-
-Plain quorum does not provide linearizability, which is demonstrated on this example given my Martin Kleppmann in his course on Distributed Systems:
-
+[[quorum|Quorum]] can provide read-after-write consistency. But plain quorum does not provide linearizability. This is demonstrated on this example given my Martin Kleppmann in his course on Distributed Systems:
 ![[quorum-not-linearizable.svg|Quorum reads and writes that are not linearizable]]
+Client 1 sets $x$ to $v_1$, but because of network conditions write on $A$ happens successfuly, and $B$ and $C$ did not write anything yet. While this $\text{set}$ operation is in progress, two other clients start reading. Client 2 gets a value from quorum $\{A,B\}$, receives $\{(t_1,v_1),(t_0,v_0)\}$, and determines $v_1$ to be the actual value based on attached timestamps. After client 2's read has finished, client 3 get a value from quorum $\{B,C\}$ and receives $v_0$ from both replicas.
+
+In this scenario client 3 observed an older value than client 2, even though in the real-time order his operation took effect after client 2's. That's a violation in a linearizable system[^6].
 
 ### ABD quorums
-ABD quorums make use of active *read repair* performed by the client. Read operation is required to make get of the value from quorum and write back an latest value-timestamp pair to replicas that reported old values. Only after that get operation is considered finished. 
+ABD quorums make use of active *read repair* performed by the client. Read operation is required to $\text{get}$ the value from quorum and write back the latest value-timestamp pair to replicas that reported old values. Only after that $\text{get}$ operation is considered finished. 
 
-This fixes plain quorum problem for get operations, because after an actual value was read by any client, the same client ensures that now every quorum member keep this actual value.
+This fixes plain quorum problem for $\text{get}$ operations, because after an actual value was read by any client, the same client ensures that now every quorum member keeps this actual value. This means that any other quorum asked by another client will have at least one member with latest value.
 
-To make this work for multiple nodes pefrorming set operations, their timestamps must reflect the real-time ordering of operations. This is ensured by having each $\text{set}$ operation first get latest timestamp from a quorum, and quorum is guaranteed to contain at least one replica that observed completed set opreation. The logical timestamp for the set opreation is an increment of maximum timestamp received from quorum, providing required ordering of timestamps.
+To make this work for multiple nodes pefrorming $\text{set}$ operations, their timestamps must reflect the real-time ordering of operations. This is ensured by having each $\text{set}$ operation first $\text{get}$ latest timestamp from a quorum, which is guaranteed to contain at least one replica that observed completed $\text{set}$ opreation. The logical timestamp for the $\text{set}$ opreation is an increment of maximum timestamp received from quorum, providing required ordering of timestamps.
 
-To resolve overlapping set operations that can have same timestamps, unique client's id also attached to the request. Then, similarly to the Lamport timestamps, later get opreation can put records with same timestamps in total order by their node IDs. This makes get and set linearizable for any number of nodes.
+To resolve overlapping $\text{set}$ operations that still can legitimately have same timestamps, unique client's ID is also attached to the request. Then, similarly to the Lamport timestamps, later $\text{get}$ opreation can put records with same timestamps in total order by their node IDs. 
 
-This algorithm assumes that *blind-write*[^4] is acceptable.
-
+This makes $\text{get}$ and $\text{set}$ linearizable for any number of nodes. But this algorithm assumes that *blind-write*[^4] is acceptable. This can be resolved with total-order broadcast and linearizable compare-and-swap.
 ```dataviewjs
 await dv.view("20-library/pipeline/views/text-sources");
 ```
@@ -87,3 +86,5 @@ await dv.view("20-library/pipeline/views/text-sources");
 [^4]: *Blind-write* is a write that does not check if the value was overwritten by other ovelaping process, opposed to *compare-and-swap*.
 
 [^5]: Also applies to shared memory on one machine, because multi-core memory is not linearizable by default. Even a single computer with multiple cores behaves a bit like a replicated system.
+
+[^6]: We can note that relations between $\text{get}$ and both $\text{set}$ operations violated nothing, since they overlapped
