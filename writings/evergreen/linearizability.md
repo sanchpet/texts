@@ -15,7 +15,10 @@ draft: true
 timeEntries:
   - startTime: 2026-12-23T07:19:20.364Z
     description: Work session
-dateModified: 2026-12-23T09:19:20.364+02:00
+    endTime: 2026-12-23T10:04:20.351+02:00
+  - startTime: 2026-12-23T08:09:22.808Z
+    description: Work session
+dateModified: 2026-12-23T10:09:22.808+02:00
 ---
 
 # Linearizability
@@ -36,25 +39,27 @@ Linearizability is a *consistency model* applied to *replicated systems*[^5]. It
 
 The main purpose of linearizability is to guarantee that clients do not read *stale* values. This model widens *read-after-write* consistency, which is defined for reads and writes made by same client. Linearizability expands this to all clients that communicate with a replicated system.
 
-As comes from definition, linearizability is defined in terms or *real time*[^1]. There is a clear distinction from logical time: linearizability does not rely on *happens-before* relation and on *concurrency*. This helps resolving the problem of defining consistency for concrurrent (in terms of happens-before relation) operations, breaking them into sequential order by using real time of start and finish of operations[^2]. 
+As comes from definition, linearizability is defined in terms or *real time*[^1]. There is a clear distinction from logical time: linearizability does not rely on *happens-before* relation and on *concurrency*. This helps resolving the problem of defining consistency for concrurrent (in terms of happens-before relation) operations[^2], breaking them into sequential order by using real time of start and finish of operations (except operations overlapping in time). 
 
 In linearizability, an operation:
 - **Starts** at the moment when it is requested by the client;
 - **Finishes**, when it's result is returned to the client;
 - Takes effect **after** another operation, if it's start time is greater than the other operation's finish time;
-- **Overlaps** with another operation, it it's start time is less than the other operation's finish time[^3].
+- **Overlaps** (mutally) with another operation, if it started after the other operation that did not finish yet[^3].
 
 Consistency for operations in terms of linearizability:
-- If any client finished $\text{set}(x,v_1)$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ as a result;
-- If any client finished $\text{get}(x) \rightarrow v_1$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ as a result;
-- If operations overlap, there is no expected outcome.
+- If any client finished $\text{set}(x,v_1)$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ or a later value as a result;
+- If any client finished $\text{get}(x) \rightarrow v_1$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ or a later value as a result;
+- If operations overlap, both results $v_0$,$v_1$ are acceptable.
 
 Basically, linearizability does not allow operations "go backwards" in time: if any read in system got new value, all reads coming next can not receive older values. Overlapping operations can have both outcomes, because by definition operation takes effect atomically sometime between start and finish, but don't know when exactly.
 
 ## Linearizability in replication algorithms
 ### Plain quorums
+[[quorum|Quorum]] can provide read-after-write consistency. But plain quorum does not provide linearizability.
+
 Plain quorum does not provide linearizability, which is demonstrated on this example given my Martin Kleppmann in his course on Distributed Systems:
-/// diagram 
+/// diagram
 
 ### ABD quorums
 ABD quorums make use of active *read repair* performed by the client. Read operation is required to make get of the value from quorum and write back an latest value-timestamp pair to replicas that reported old values. Only after that get operation is considered finished. 
