@@ -12,6 +12,10 @@ sources:
   - "[[kleppmann-distributed-systems|Distributed Systems]]"
 created: 2026-12-22
 draft: true
+timeEntries:
+  - startTime: 2026-12-23T07:19:20.364Z
+    description: Work session
+dateModified: 2026-12-23T09:19:20.364+02:00
 ---
 
 # Linearizability
@@ -25,17 +29,29 @@ actions:
     command: obsidian-shellcommands:shell-command-gardennote01
 ```
 
-Linearizability is a *consistency model* applied to *replicated systems*. 
-that implies that any client performing an operation on the system sees it's "up-to-date" state. 
+Linearizability is a *consistency model* applied to *replicated systems*[^5]. It states following:
+- Every opreation takes some time: it has *start* time and *finish* time (in terms of real time), and takes effect **atomically** sometime in between;
+- All operations behave as if executed on **single copy** of the data, even if system has multiple repicas;
+- This leads to that any operation in system returns "up-to-date" values.
 
-This model widens *read-after-write* consistency. While read-after-write refers to reads and writes made by same client, linearizability expands this to all clients that communicate with a replicated system.
+The main purpose of linearizability is to guarantee that clients do not read *stale* values. This model widens *read-after-write* consistency, which is defined for reads and writes made by same client. Linearizability expands this to all clients that communicate with a replicated system.
 
-Linearizability is defined in terms or *real time*[^1]. Linearizability does not rely on *happens-before* relation and on *concurrency*. In fact, this helps resolving the problem of applying consistency for concrurrent (in terms of happens-before relation) operations, breaking them into sequential order by using real time of start and finish of operations[^2]. 
+As comes from definition, linearizability is defined in terms or *real time*[^1]. There is a clear distinction from logical time: linearizability does not rely on *happens-before* relation and on *concurrency*. This helps resolving the problem of defining consistency for concrurrent (in terms of happens-before relation) operations, breaking them into sequential order by using real time of start and finish of operations[^2]. 
 
-Linearizability says, that if any client finished a write operation, then any other client that starts a read operation later should read back latest value. It also states that if any client finished and operation and read a value, no other client that starts reading later should read an older value (basically, linearizability does not allow operations go backwards in time). For operations that overlap in real time[^3] there is no expected outcome: it is allowed to read both old and new value if a read operation overlaps with write operation.
+In linearizability, an operation:
+- **Starts** at the moment when it is requested by the client;
+- **Finishes**, when it's result is returned to the client;
+- Takes effect **after** another operation, if it's start time is greater than the other operation's finish time;
+- **Overlaps** with another operation, it it's start time is less than the other operation's finish time[^3].
+
+Consistency for operations in terms of linearizability:
+- If any client finished $\text{set}(x,v_1)$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ as a result;
+- If any client finished $\text{get}(x) \rightarrow v_1$ operation, all $\text{get}(x)$ operations coming after it must receive $v_1$ as a result;
+- If operations overlap, there is no expected outcome.
+
+Basically, linearizability does not allow operations "go backwards" in time: if any read in system got new value, all reads coming next can not receive older values. Overlapping operations can have both outcomes, because by definition operation takes effect atomically sometime between start and finish, but don't know when exactly.
 
 ## Linearizability in replication algorithms
-
 ### Plain quorums
 Plain quorum does not provide linearizability, which is demonstrated on this example given my Martin Kleppmann in his course on Distributed Systems:
 /// diagram 
@@ -62,3 +78,5 @@ await dv.view("20-library/pipeline/views/text-sources");
 [^3]: Operations can take some time to the client, that's why they have start time and finish time, and can overlap.
 
 [^4]: *Blind-write* is a write that does not check if the value was overwritten by other ovelaping process, opposed to *compare-and-swap*.
+
+[^5]: Also applies to shared memory on one machine, because multi-core memory is not linearizable by default. Even a single computer with multiple cores behaves a bit like a replicated system.
