@@ -59,7 +59,8 @@ Basically, linearizability does not allow operations "go backwards" in time: if 
 [[quorum|Quorum]] can provide read-after-write consistency. But plain quorum does not provide linearizability.
 
 Plain quorum does not provide linearizability, which is demonstrated on this example given my Martin Kleppmann in his course on Distributed Systems:
-/// diagram
+
+![[quorum-not-linearizable.svg|Quorum reads and writes that are not linearizable]]
 
 ### ABD quorums
 ABD quorums make use of active *read repair* performed by the client. Read operation is required to make get of the value from quorum and write back an latest value-timestamp pair to replicas that reported old values. Only after that get operation is considered finished. 
