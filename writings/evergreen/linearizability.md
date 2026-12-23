@@ -18,7 +18,8 @@ timeEntries:
     endTime: 2026-12-23T10:04:20.351+02:00
   - startTime: 2026-12-23T08:09:22.808Z
     description: Work session
-dateModified: 2026-12-23T10:09:22.808+02:00
+    endTime: 2026-12-23T10:54:22.794+02:00
+dateModified: 2026-12-23T10:54:22.902+02:00
 ---
 
 # Linearizability
