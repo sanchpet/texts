@@ -18,7 +18,7 @@ chunks: true
 cover: "[[newport-deep-work.jpg]]"
 description: The ability to work long without distraction as a rare and valuable skill — and the rules for building it.
 created: 2026-11-17
-translation: machine
+translation:
 timeEntries:
   - startTime: 2026-12-06T06:23:30.688Z
     description: Work session
@@ -29,21 +29,6 @@ timeEntries:
   - startTime: 2026-12-06T15:05:00.643Z
     description: Work session
     endTime: 2026-12-06T19:50:00.601+04:00
-  - startTime: 2026-12-25T11:52:09.078Z
-    description: Work session
-    endTime: 2026-12-25T14:37:09.045+02:00
-  - startTime: 2026-12-25T12:41:35.450Z
-    description: Work session
-    endTime: 2026-12-25T13:07:01.390Z
-  - startTime: 2026-12-25T13:11:26.031Z
-    description: Work session
-    endTime: 2026-12-25T15:31:00.068+02:00
-  - startTime: 2026-12-25T14:00:19.467Z
-    description: Work session
-    endTime: 2026-12-25T14:00:25.718Z
-  - startTime: 2026-12-25T14:00:32.126Z
-    description: Work session
-    endTime: 2026-12-25T16:45:25.863+02:00
 dateModified: 2026-12-25T16:45:26.171+02:00
 ---
 

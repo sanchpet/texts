@@ -14,6 +14,22 @@ created: 2026-12-25
 published: 2026-12-25
 revised: 2026-12-25
 revision: 1
+timeEntries:
+  - startTime: 2026-12-25T11:52:09.078Z
+    description: Work session
+    endTime: 2026-12-25T14:37:09.045+02:00
+  - startTime: 2026-12-25T12:41:35.450Z
+    description: Work session
+    endTime: 2026-12-25T13:07:01.390Z
+  - startTime: 2026-12-25T13:11:26.031Z
+    description: Work session
+    endTime: 2026-12-25T15:31:00.068+02:00
+  - startTime: 2026-12-25T14:00:19.467Z
+    description: Work session
+    endTime: 2026-12-25T14:00:25.718Z
+  - startTime: 2026-12-25T14:00:32.126Z
+    description: Work session
+    endTime: 2026-12-25T16:45:25.863+02:00
 ---
 ```meta-bind-button
 label: Publish
