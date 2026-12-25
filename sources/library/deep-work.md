@@ -18,7 +18,6 @@ chunks: true
 cover: "[[newport-deep-work.jpg]]"
 description: The ability to work long without distraction as a rare and valuable skill — and the rules for building it.
 created: 2026-11-17
-translation:
 timeEntries:
   - startTime: 2026-12-06T06:23:30.688Z
     description: Work session
