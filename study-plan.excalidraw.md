@@ -254,7 +254,7 @@ zHtg5UYX: [[outlive]]
 
 w8HgPJ8Z: [[no-bullshit-guide-to-math-and-physics]]
 
-iUIya7nY: [[deep-work]]
+iUIya7nY: [[50-garden/sources/library/deep-work]]
 
 xRMn94Go: [[50-garden/sources/library/index|Library]]
 

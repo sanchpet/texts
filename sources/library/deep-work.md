@@ -43,7 +43,8 @@ timeEntries:
     endTime: 2026-12-25T14:00:25.718Z
   - startTime: 2026-12-25T14:00:32.126Z
     description: Work session
-dateModified: 2026-12-25T16:00:32.126+02:00
+    endTime: 2026-12-25T16:45:25.863+02:00
+dateModified: 2026-12-25T16:45:26.171+02:00
 ---
 
 ```dataviewjs
