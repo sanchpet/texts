@@ -142,7 +142,9 @@ timeEntries:
   - startTime: 2026-12-25T07:34:11.541Z
     description: Work session
     endTime: 2026-12-25T10:10:41.923+02:00
-dateModified: 2026-12-25T10:10:42.681+02:00
+  - startTime: 2026-12-25T08:20:56.177Z
+    description: Work session
+dateModified: 2026-12-25T10:20:56.177+02:00
 tags:
   - focus
 translation:
