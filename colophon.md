@@ -32,7 +32,7 @@ The fonts are built into the site, see [Fontsource](https://github.com/fontsourc
 # Design
 The dark theme imitates graphite, the light one paper. Instead of straight lines there are pencil strokes.
 
-I borrowed the ideas of a custom cursor and of the contents as dashes in the margin from [Aaron Pham](https://aarnphm.xyz).
+Some of deisgn decisions were inspiured by the brilliant website of [Aaron Pham](https://aarnphm.xyz).
 
 The tech radar is inspired by the [Technology Radar](https://www.thoughtworks.com/radar) by Thoughtworks.
 
