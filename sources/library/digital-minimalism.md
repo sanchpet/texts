@@ -5,20 +5,20 @@ invested: true
 id: R-005
 short: Цифровой минимализм
 aliases:
-  - "Digital Minimalism"
-author: "Cal Newport"
+  - Digital Minimalism
+author: Cal Newport
 year: 2019
-category: "work and attention"
-status: done
-plan: "leisure"
+category: work and attention
+status: in-progress
+plan: leisure
 queue:
-want:
+want: 4
 demand: false
 chunks: true
 cover: "[[newport-digital-minimalism.jpg]]"
 description: "A philosophy of technology use: keep the few things that serve your values and calmly do without the rest."
 created: 2026-11-17
-translation: machine
+started: 2026-12-26
 ---
 
 ```dataviewjs
