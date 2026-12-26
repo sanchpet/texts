@@ -9,7 +9,7 @@ aliases:
 author: Cal Newport
 year: 2016
 category: work and attention
-status: in-progress
+status: done
 plan: practice
 queue:
 want: 3
@@ -29,6 +29,8 @@ timeEntries:
     description: Work session
     endTime: 2026-12-06T19:50:00.601+04:00
 dateModified: 2026-12-25T16:45:26.171+02:00
+started: 2026-12-01
+finished: 2026-12-26
 ---
 
 ```dataviewjs
