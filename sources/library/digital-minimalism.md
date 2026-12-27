@@ -39,12 +39,8 @@ actions:
     openNote: true
 ```
 
-```dataview
-TABLE rows.file.cday AS "Date"
-FROM [[]] OR [[R-005-digital-minimalism]]
-WHERE type = "learn-note"
-GROUP BY link(file.link, regexreplace(file.aliases[0], " \([^()]*\)$", "")) AS "Note"
-SORT rows.file.ctime ASC
+```dataviewjs
+await dv.view("20-library/pipeline/views/drafts-panel", { mode: "notes" });
 ```
 
 ## Related writings

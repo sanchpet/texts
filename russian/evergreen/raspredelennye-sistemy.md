@@ -5,8 +5,6 @@ aliases:
 domain: engineering
 channels:
 announce:
-drafts:
-  - "[[d-035-raspredelennye-sistemy]]"
 sources:
   - "[[kleppmann-distributed-systems|Распределённые системы]]"
 created: 2026-11-21

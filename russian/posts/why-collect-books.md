@@ -5,7 +5,6 @@ domain: thinking
 channels: [sanchpetblog]
 published: 2026-05-14
 link: "https://t.me/sanchpetblog/357"
-drafts: ["[[d-016-why-collect-books]]"]
 cover: "[[why-collect-books-cover.jpg]]"
 lang: ru
 ---

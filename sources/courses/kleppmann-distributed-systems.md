@@ -223,12 +223,8 @@ actions:
     openNote: true
 ```
 
-```dataview
-TABLE rows.file.cday AS "Date"
-FROM [[]] OR [[R-033-kleppmann-distributed-systems]]
-WHERE type = "learn-note"
-GROUP BY link(file.link, regexreplace(file.aliases[0], " \([^()]*\)$", "")) AS "Note"
-SORT rows.file.ctime ASC
+```dataviewjs
+await dv.view("20-library/pipeline/views/drafts-panel", { mode: "notes" });
 ```
 
 ```dataviewjs
