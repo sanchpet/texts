@@ -10,7 +10,11 @@ filters:
   and:
     - type == "book"
     - file.inFolder("library")
+formulas:
+  read: if(finished, finished, "")
 properties:
+  writings:
+    displayName: Writings
   author:
     displayName: Author
   year:
@@ -44,6 +48,7 @@ views:
     name: List
     order:
       - file.name
+      - writings
       - author
       - year
       - category
@@ -51,8 +56,10 @@ views:
       - plan
       - queue
     sort:
-      - property: status
-        direction: ASC
-      - property: queue
+      - property: writings
+        direction: DESC
+      - property: formula.read
+        direction: DESC
+      - property: author
         direction: ASC
 ```
