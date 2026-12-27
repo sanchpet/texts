@@ -14,8 +14,8 @@ created: 2026-12-18
 tags:
   - distributed-systems
 published: 2026-12-18
-revised: 2026-12-18
-revision: 1
+revised: 2026-12-27
+revision: 2
 timeEntries:
   - startTime: 2026-12-27T12:12:38.156Z
     description: Work session
