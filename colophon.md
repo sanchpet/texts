@@ -36,6 +36,8 @@ Some of deisgn decisions were inspiured by the brilliant website of [Aaron Pham]
 
 The tech radar is inspired by the [Technology Radar](https://www.thoughtworks.com/radar) by Thoughtworks.
 
+Read books in the [[50-garden/sources/library/index|library]] wear the spines of their real editions, redrawn from photographs of the books: an idea from Aaron's [antilibrary](https://aarnphm.xyz/antilibrary). Their lettering is set in open typefaces close to the originals: [Montserrat](https://github.com/JulietaUla/Montserrat), [Oswald](https://github.com/googlefonts/OswaldFont), [Barlow](https://github.com/jpt/barlow), [Libre Baskerville](https://github.com/impallari/Libre-Baskerville) and [Comfortaa](https://github.com/googlefonts/comfortaa).
+
 Links to texts that are not written yet, and the [[50-garden/drafts|list]] that ranks them by what points at them, follow the [red links](https://en.wikipedia.org/wiki/Wikipedia:Red_link) and wanted pages of wikis.
 
 # Inspiration
