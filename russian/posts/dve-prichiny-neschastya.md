@@ -1,10 +1,10 @@
 ---
-type: evergreen
+type: post
 aliases: ["Две причины несчастья"]
 domain: thinking
 published: 2026-04-01
-revised: 2026-04-01
-revision: 1
+formerly:
+  - evergreen/dve-prichiny-neschastya
 channels: [sanchpetblog, mim-club]
 link:
   - https://t.me/sanchpetblog/350
