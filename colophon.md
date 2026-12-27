@@ -36,6 +36,8 @@ Some of deisgn decisions were inspiured by the brilliant website of [Aaron Pham]
 
 The tech radar is inspired by the [Technology Radar](https://www.thoughtworks.com/radar) by Thoughtworks.
 
+Links to texts that are not written yet, and the [[50-garden/drafts|list]] that ranks them by what points at them, follow the [red links](https://en.wikipedia.org/wiki/Wikipedia:Red_link) and wanted pages of wikis.
+
 # Inspiration
 
 I started taking notes a very long time ago. I want to thank [Tseren Tserenov](https://github.com/TserenTserenov) and [Anatoly Levenchuk](https://github.com/ailev) from [MIM](https://system-school.ru/) for helping me put new meaning into the method of thinking by writing.
