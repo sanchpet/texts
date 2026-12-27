@@ -12,13 +12,8 @@ revised: 2026-11-22
 revision: 1
 ---
 
-```meta-bind-button
-label: Publish
-tooltip: "Runs the publish-note command: dates, draft off, push to the site; the button does not show on the site"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+```dataviewjs
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 When working with systems, *modelling* is a very important step. A *model* is an abstraction that lets an observer of a system single out the characteristics of interest in it.

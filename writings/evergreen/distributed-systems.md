@@ -12,13 +12,8 @@ revised: 2026-11-21
 revision: 1
 ---
 
-```meta-bind-button
-label: Publish
-tooltip: "Runs the publish-note command: dates, draft off, push to the site; the button does not show on the site"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+```dataviewjs
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 ### What a distributed system is

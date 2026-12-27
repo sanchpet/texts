@@ -12,16 +12,7 @@ draft: true
 ---
 
 ```dataviewjs
-await dv.view("20-library/pipeline/views/draft-actions");
-```
-
-```meta-bind-button
-label: Publish
-tooltip: "Runs the publish-note command: dates, draft off, push to the site; the button does not show on the site"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 

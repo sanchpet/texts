@@ -23,13 +23,8 @@ timeEntries:
 dateModified: 2026-12-27T14:13:27.053+02:00
 ---
 
-```meta-bind-button
-label: Publish
-tooltip: "Runs the publish-note command: dates, draft off, push to the site; the button does not show on the site"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+```dataviewjs
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 *Broadcast*[^1] is a form of **group communication**, where one group member sends a message and all nodes in the group deliver it[^3]. Accordingly, a *broadcast protocol* is an algorithm that achieves this. Broadcast protocols are built upon *point-to-point* messaging[^2]. These algorithms are building blocks for higher-level distributed algorithms. 

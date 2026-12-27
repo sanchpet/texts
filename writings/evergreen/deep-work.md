@@ -31,13 +31,8 @@ timeEntries:
     description: Work session
     endTime: 2026-12-25T16:45:25.863+02:00
 ---
-```meta-bind-button
-label: Publish
-tooltip: "Runs the publish-note command: dates, draft off, push to the site; the button does not show on the site"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+```dataviewjs
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 *Deep work* is a concept introduced by Cal Newport in his [[50-garden/sources/library/deep-work|book]] of the same name. Newport defines it as follows:

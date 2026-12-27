@@ -31,13 +31,8 @@ lang: ru
 published: 2026-12-20
 ---
 
-```meta-bind-button
-label: Publish
-tooltip: "Runs the publish-note command: dates, draft off, push to the site; the button does not show on the site"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+```dataviewjs
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 ![[gruziya-20261220190437.jpg]]

@@ -16,13 +16,8 @@ revised: 2026-12-19
 revision: 1
 ---
 
-```meta-bind-button
-label: Publish
-tooltip: "Runs the publish-note command: dates, draft off, push to the site; the button does not show on the site"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+```dataviewjs
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 *Quorum* is a minimum set of nodes in a *replication* group that have to acknowledge the request to count it as successful[^2]. It is one of the approaches and building blocks to achieve *fault-tolerant* replication — the state in which the system can continue operating despite some faulty replicas. 

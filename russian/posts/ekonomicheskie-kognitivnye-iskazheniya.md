@@ -26,13 +26,8 @@ published: 2026-11-23
 lang: ru
 ---
 
-```meta-bind-button
-label: Опубликовать
-tooltip: "Команда «Опубликовать заметку»: даты, снятие draft, пуш сайта; на сайте кнопка не видна"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+```dataviewjs
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 Ричард Талер написал замечательную [[misbehaving|книгу]] о поведенческой экономике, в которой пояснил суть науки, предтечи её зарождения и развитие.

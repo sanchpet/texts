@@ -31,13 +31,8 @@ revised: 2026-12-27
 revision: 1
 ---
 
-```meta-bind-button
-label: Publish
-tooltip: "Runs the publish-note command: dates, draft off, push to the site; the button does not show on the site"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+```dataviewjs
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 One of the ways to implement FIFO-total order [[broadcast]] for message delivery is through having a single leader, who sequences messages and broadcasts them via FIFO order. This leader becomes a *SPOF* (single point of failure). For a system to stay *highly available*, it needs an algorithm for automatic *failover* via leader change without data loss and without the need for manual intervention.

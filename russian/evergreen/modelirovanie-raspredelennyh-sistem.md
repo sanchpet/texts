@@ -16,13 +16,8 @@ description: Из чего строится модель распределён�
 lang: ru
 ---
 
-```meta-bind-button
-label: Опубликовать
-tooltip: "Команда «Опубликовать заметку»: даты, снятие draft, пуш сайта; на сайте кнопка не видна"
-style: primary
-actions:
-  - type: command
-    command: obsidian-shellcommands:shell-command-gardennote01
+```dataviewjs
+await dv.view("20-library/pipeline/views/text-actions");
 ```
 
 При работе с системами *моделирование* является очень важным шагом. *Модель* - это абстракция, которая позволяет смотрящему на систему выделить основные интересующие его характеристики в этой системе. 
