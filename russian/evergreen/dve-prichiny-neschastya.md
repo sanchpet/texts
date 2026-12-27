@@ -2,13 +2,13 @@
 type: evergreen
 aliases: ["Две причины несчастья"]
 domain: thinking
+published: 2026-04-01
 revised: 2026-04-01
 revision: 1
 channels: [sanchpetblog, mim-club]
 link:
   - https://t.me/sanchpetblog/350
   - https://systemsworld.club/t/dve-prichiny-neschastya/37861
-draft: true
 lang: ru
 ---
 На текущий момент мне известны и понятны две причины несчастья.
