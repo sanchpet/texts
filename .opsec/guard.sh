@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# opsec guard — refuse a commit carrying employer-identifying material.
+# opsec guard — refuse a commit carrying employer-identifying material, or
+# naming a file of the private vault this repository is nested in.
 #
 # This repository is exchanged between a personal and a corporate machine, so
 # the commit is the boundary. The mechanism lives here; the pattern list does
@@ -112,6 +113,45 @@ for f in "${files[@]}"; do
 	blobs+=("$dest")
 	n=$((n + 1))
 done
+
+# The second boundary is the vault this repository is nested in. The repository
+# is public and the vault is private: a link or a property that names a vault
+# file publishes that the file exists, and often what it is about. These rules
+# hold nothing secret, so unlike the denylist they live here. `[[50-garden/…]]`
+# is this repository itself and passes.
+VAULT_ID='(ASP-[0-9]|T-[0-9]|d-[0-9]{3}|R-[0-9]{3})'
+VAULT_PATH='(00|10|20|30|70|80|90)-[a-z][a-z-]*/'
+VAULT_LINK="\\[\\[($VAULT_ID|$VAULT_PATH)"
+VAULT_VALUE="^[[:space:]]*([A-Za-z_][A-Za-z0-9_-]*:|-)[[:space:]]*[\"']?($VAULT_ID|$VAULT_PATH)"
+
+vault=()
+for i in "${!blobs[@]}"; do
+	case "${names[$i]}" in *.md) ;; *) continue ;; esac
+	while IFS= read -r hit; do
+		[ -n "$hit" ] || continue
+		vault+=("$(printf '  %-52s line %-7s a link to a private vault file' "${names[$i]}" "${hit%%:*}")")
+	done < <(grep -n -E -e "$VAULT_LINK" -- "${blobs[$i]}" || true)
+	# Frontmatter only: from a leading `---` to the next one. `id` is the note's own
+	# identifier, not a pointer to another file.
+	while IFS= read -r hit; do
+		[ -n "$hit" ] || continue
+		vault+=("$(printf '  %-52s line %-7s a property naming a private vault file' "${names[$i]}" "${hit%%:*}")")
+	done < <(awk 'NR == 1 && !/^---[[:space:]]*$/ { exit } NR > 1 && /^---/ { exit } NR > 1 { print NR ":" $0 }' "${blobs[$i]}" \
+		| grep -v -E -e "$VAULT_LINK" -e '^[0-9]+:id:' | grep -E -e "^[0-9]+:${VAULT_VALUE#^}" || true)
+done
+
+if [ "${#vault[@]}" -gt 0 ]; then
+	{
+		echo "opsec guard: BLOCKED — this commit names files of the private vault."
+		echo
+		printf '%s\n' "${vault[@]}"
+		echo
+		echo "This repository is public. Remove the link or the property, or keep the note in"
+		echo "the vault. A link into this repository is written [[50-garden/...]] and passes."
+		echo "Do not pass --no-verify."
+	} >&2
+	exit 1
+fi
 
 findings=()
 report() { findings+=("  $1"); }
