@@ -62,7 +62,7 @@ The claim is that deep work is what can help one to achieve a top level in both 
 ### Mastering hard things quicker
 As I wrote in an article about [[thinking]], to stay a sought-after professional in the current fast-paced world with new technologies emerging faster and faster, one should be able to learn new and often hard methods of efficiently achieving results in a selected area, so-called *bleeding edge* or *state-of-the-art* (SoTA).
 
-To learn requires intense concentration and time. No learning happens in a one-time session. Learning consists of repeated bursts of concentrated application of research, active recall and spaced repetition, and these quantitative small changes eventually lead to a qualitative breakthrough[^3]. This can be achieved through *deliberate practice* (which will receive its own note) with its two core components:
+To learn requires intense concentration and time. No learning happens in a one-time session. Learning consists of repeated bursts of concentrated application of research, active recall and spaced repetition, and these quantitative small changes eventually lead to a qualitative breakthrough[^3]. This can be achieved through *[[deliberate-practice|deliberate practice]]* (which will receive its own note) with its two core components:
 - Attention, focused tightly on a specific skill or idea;
 - Feedback, so that one can correct their approach.
 
@@ -77,7 +77,7 @@ $$
 $$
 > I'd like to make a humble contribution to this: the catch here is that the `Time Spent` variable does not always affect the outcome linearly. After some point adding more hours will bring less outcome and at the same time suppress recovery, which can add long-term negative effects.
 
-If one has read Newport's book or this article, it might be that they are as much a workaholic as me, and can share the impression that in most cases the first multiplier isn't what's really holding one's productivity back. Rather than just adding hours, one can batch their work in distraction-free deep sessions so they can produce more at the same time. Absence of distractions and getting rid of multitasking can lead to more output produced, which can be well explained by the *attention residue* effect (which is also waiting for its own note).
+If one has read Newport's book or this article, it might be that they are as much a workaholic as me, and can share the impression that in most cases the first multiplier isn't what's really holding one's productivity back. Rather than just adding hours, one can batch their work in distraction-free deep sessions so they can produce more at the same time. Absence of distractions and getting rid of multitasking can lead to more output produced, which can be well explained by the *[[attention-residue|attention residue]]* effect (which is also waiting for its own note).
 
 This doesn't deny that to thrive one still needs to work a lot, but in a field full of workaholics throwing even more hours at one point can start affecting performance negatively. 
 

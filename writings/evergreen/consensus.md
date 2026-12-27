@@ -47,9 +47,9 @@ One of the ways to implement FIFO-total order [[broadcast]] for message delivery
 - All non-faulty nodes will decide on **the same value**;
 - Once a decision is made, **it is final**.
 
-The two best-known consensus algorithms are *Paxos* [Lamport, 1998] and *Raft* [Ongaro and Ousterhout, 2014]. In [[distributed-systems|distributed systems]], consensus algorithms can be used to implement FIFO-total order broadcast and automatic leader change.
+The two best-known consensus algorithms are *Paxos* [Lamport, 1998] and *Raft* [Ongaro and Ousterhout, 2014]. In [[distributed-systems|distributed systems]], consensus algorithms can be used to implement [[total-order-broadcast|FIFO-total order broadcast]] and automatic leader change.
 
-The leader election process uses [[quorum|quorums]] for voting. How this process is carried out by a consensus algorithm will be examined later in a separate note.
+The [[leader-election|leader election]] process uses [[quorum|quorums]] for voting. How this process is carried out by a consensus algorithm will be examined later in a separate note.
 
 ## Consensus & atomic commit
 Both of these problems are superficially about agreement on the same value for all nodes in a system. However, they have significant differences that deserve a distinction between the agreement property of consensus and *atomic commitment*:

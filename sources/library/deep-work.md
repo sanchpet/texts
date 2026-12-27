@@ -31,6 +31,8 @@ timeEntries:
 dateModified: 2026-12-25T16:45:26.171+02:00
 started: 2026-12-01
 finished: 2026-12-26
+tags:
+  - focus
 ---
 
 ```dataviewjs

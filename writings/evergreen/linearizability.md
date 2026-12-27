@@ -74,7 +74,7 @@ To make this work for multiple nodes performing $\text{set}$ operations, their t
 
 To resolve overlapping $\text{set}$ operations that still can legitimately have the same timestamps, the client's unique ID is also attached to the request. Then, similarly to Lamport timestamps, a later $\text{get}$ operation can put records with the same timestamps in a total order by their node IDs. 
 
-This makes $\text{get}$ and $\text{set}$ linearizable for any number of nodes. But this algorithm assumes that a *blind-write*[^4] is acceptable. This can be resolved with total-order broadcast and linearizable compare-and-swap.
+This makes $\text{get}$ and $\text{set}$ linearizable for any number of nodes. But this algorithm assumes that a *blind-write*[^4] is acceptable. This can be resolved with [[total-order-broadcast|total-order broadcast]] and linearizable compare-and-swap.
 ```dataviewjs
 await dv.view("20-library/pipeline/views/text-sources");
 ```
