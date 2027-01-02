@@ -9,9 +9,9 @@ channels:
 announce:
 sources:
   - "[[kleppmann-distributed-systems|Distributed Systems]]"
-  - "Werner Vogels. Eventually consistent. Communications of the ACM, 52(1):40–44, 2009. https://doi.org/10.1145/1435417.1435432"
-  - "Seth Gilbert and Nancy Lynch. Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services. ACM SIGACT News, 33(2):51–59, 2002. https://doi.org/10.1145/564585.564601"
-  - "Martin Kleppmann. A critique of the CAP theorem. arXiv:1509.05393, 2015. https://arxiv.org/abs/1509.05393"
+  - Werner Vogels. Eventually consistent. Communications of the ACM, 52(1):40–44, 2009. https://doi.org/10.1145/1435417.1435432
+  - Seth Gilbert and Nancy Lynch. Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services. ACM SIGACT News, 33(2):51–59, 2002. https://doi.org/10.1145/564585.564601
+  - Martin Kleppmann. A critique of the CAP theorem. arXiv:1509.05393, 2015. https://arxiv.org/abs/1509.05393
   - "Martin Kleppmann, Adam Wiggins, Peter van Hardenberg, and Mark McGranaghan. Local-first software: you own your data, in spite of the cloud. Onward! at SPLASH, 2019. https://doi.org/10.1145/3359591.3359737"
 created: 2027-01-02
 timeEntries:
@@ -29,7 +29,8 @@ timeEntries:
     endTime: 2027-01-02T11:39:37.055+02:00
   - startTime: 2027-01-02T09:52:16.435Z
     description: Work session
-dateModified: 2027-01-02T11:52:16.435+02:00
+    endTime: 2027-01-02T10:20:20.622Z
+dateModified: 2027-01-02T12:20:20.622+02:00
 published: 2027-01-02
 revised: 2027-01-02
 revision: 1
