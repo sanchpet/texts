@@ -34,6 +34,7 @@ dateModified: 2027-01-02T12:20:20.622+02:00
 published: 2027-01-02
 revised: 2027-01-02
 revision: 1
+description: When linearizability becomes an obstacle.
 ---
 
 ```dataviewjs
